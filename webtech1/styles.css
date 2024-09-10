@@ -270,6 +270,10 @@ a:hover {
     position: relative;
     height: 420px;
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 .fifth-page::before {
@@ -300,7 +304,6 @@ a:hover {
 .cmt1 {
     margin-left: 15px;
     text-align: center;
-    margin-top: 145px;
     margin-bottom: 10px;
     padding: 0;
     font-size: 22px;
@@ -322,7 +325,6 @@ a:hover {
     height: 40px;
     width: 138px;
     text-align: center;
-    margin-left: 729px;
 }
 
 .footer {
@@ -333,6 +335,7 @@ a:hover {
 .cmt3 {
     color: white;
     text-align: center;
+    justify-content: center;
     padding-top: 80px;
     font-size: 16px;
 }
@@ -340,6 +343,7 @@ a:hover {
 .footer p {
     color: #b4b4b4;
     text-align: center;
+    justify-content: center;
     font-weight: normal;
     margin-bottom: 20px;
     font-size: 12px;
@@ -348,8 +352,10 @@ a:hover {
 .logos {
     display: flex;
     flex-direction: row;
-    margin-left: 640px;
+    justify-content: center;
+    align-items: center;
     margin-top: 37px;
+    margin-left: 50px;
 }
 
 .footer img {
