@@ -41,7 +41,7 @@ a:hover {
 
 .first-page {
     width: 100%;
-    height: 560px;
+    height: 580px;
     overflow: hidden;
     position: inherit;
     background-image: url('images/images/lawyer.jpg');
@@ -50,12 +50,12 @@ a:hover {
 }
 
 .signin {
-    height: 258px;
+    height: 282px;
     width: 220px;
     background-color: #0c3c5e;
     color: white;
     margin-left: 360px;
-    margin-top: 100px;
+    margin-top: 140px;
     padding: 20px;
 }
 
@@ -94,12 +94,11 @@ a:hover {
 .btn1 {
     background-color: gold;
     margin-left: 6px;
-    font-size: 10px;
+    font-size: 9px;
     color: #1d2530;
     height: 35px;
     width: 53%;
-    padding-right: 10px;
-    padding-left: 10px;
+    padding-left: 5px;
     text-align: center;
 }
 
@@ -317,13 +316,12 @@ a:hover {
 
 .btn2 {
     background-color: gold;
-    /* border: gold; */
     font-size: 16px;
     color: #1d2530;
     height: 40px;
     width: 170px;
     text-align: center;
-    margin-left: 695px;
+    margin-left: 735px;
 }
 
 .footer {
@@ -347,7 +345,7 @@ a:hover {
 .logos {
     display: flex;
     flex-direction: row;
-    margin-left: 520px;
+    margin-left: 550px;
 }
 
 .footer img {
