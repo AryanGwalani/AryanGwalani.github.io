@@ -317,12 +317,12 @@ a:hover {
 
 .btn2 {
     background-color: gold;
-    font-size: 16px;
+    font-size: 12px;
     color: #1d2530;
     height: 40px;
-    width: 170px;
+    width: 138px;
     text-align: center;
-    margin-left: 735px;
+    margin-left: 729px;
 }
 
 .footer {
@@ -334,6 +334,7 @@ a:hover {
     color: white;
     text-align: center;
     padding-top: 60px;
+    font-size: 16px;
 }
 
 .footer p {
@@ -341,15 +342,16 @@ a:hover {
     text-align: center;
     font-weight: normal;
     margin-bottom: 20px;
+    font-size: 12px;
 }
 
 .logos {
     display: flex;
     flex-direction: row;
-    margin-left: 550px;
+    margin-left: 610px;
 }
 
 .footer img {
-    height: 40px;
-    padding: 30px;
+    height: 21px;
+    padding: 27px;
 }
