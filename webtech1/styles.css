@@ -18,12 +18,12 @@ body {
 .menu {
     font-size: 16px;
     color: #454545;
-    padding-left: 320px;
+    padding-left: 263px;
 }
 
 .nav2 {
     list-style: none;
-    padding-right: 238px;
+    padding-right: 260px;
     margin-top: 20px;
     display: flex;
 }
