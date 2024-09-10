@@ -333,7 +333,7 @@ a:hover {
 .cmt3 {
     color: white;
     text-align: center;
-    padding-top: 60px;
+    padding-top: 80px;
     font-size: 16px;
 }
 
@@ -348,10 +348,11 @@ a:hover {
 .logos {
     display: flex;
     flex-direction: row;
-    margin-left: 610px;
+    margin-left: 640px;
+    margin-top: 37px;
 }
 
 .footer img {
-    height: 21px;
-    padding: 27px;
+    height: 24px;
+    padding-right: 48px;
 }
