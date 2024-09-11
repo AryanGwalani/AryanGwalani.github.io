@@ -251,12 +251,14 @@ a:hover {
     padding-top: 20px;
     font-size: 22px;
     color: #333333;
+    font-weight: 600;
 }
 
 .time {
     font-size: 22px;
     padding-bottom: 30px;
     color: #333333;
+    font-weight: 600;
 }
 
 .button {
