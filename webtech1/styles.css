@@ -99,6 +99,7 @@ a:hover {
 
 .btn1 {
     background-color: gold;
+    border-style: none;
     margin-left: 35px;
     font-size: 12px;
     color: #1d2530;
@@ -264,6 +265,7 @@ a:hover {
 
 .button {
     background-color: #003366;
+    border-style: none;
     color: white;
     height: 50px;
     width: 130px;
@@ -327,6 +329,7 @@ a:hover {
 
 .btn2 {
     background-color: gold;
+    border-style: none;
     font-size: 12px;
     color: #1d2530;
     height: 40px;
