@@ -1,0 +1,963 @@
+import {
+  nitk,
+  usc,
+  cluboard,
+  cash_flow,
+  gdsc,
+  iris,
+  ecell,
+  genesis,
+  iitbom,
+  portfolio,
+  publiclab,
+  zulip,
+  cdc,
+  resort,
+  maths,
+  antenna,
+  placeicon,
+  recruitment,
+  huntly,
+  oracle,
+  yogify,
+  cctv,
+  traffic,
+  averlon,
+  devfolio,
+  spit,
+  nptel,
+  iccnt,
+  polkadot,
+  lightspeed,
+  dennisivy,
+  manipal,
+  weather,
+  icon,
+  ethforall,
+  marpu,
+  ocu1,
+  ocu2,
+  jpmorg,
+  d2c,
+  images,
+} from "../assets";
+
+import {
+  AiFillGithub,
+  AiFillInstagram,
+  AiFillLinkedin,
+  AiFillHtml5,
+  AiOutlineGitlab,
+} from "react-icons/ai";
+
+import {
+  SiLeetcode,
+  SiDjango,
+  SiKeras,
+  SiTensorflow,
+  SiJavascript,
+  SiBootstrap,
+  SiReact,
+  SiTailwindcss,
+  SiPython,
+  SiCplusplus,
+  SiC,
+  SiRubyonrails,
+  SiJquery,
+  SiVisualstudiocode,
+  SiPostman,
+  SiGit,
+  SiMysql,
+  SiSolidity,
+  SiNetlify,
+  SiChartdotjs,
+  SiVite,
+  SiArduino,
+  SiWeb3Dotjs,
+  SiIpfs,
+  SiDotnet,
+  SiTwilio,
+  SiFlutter,
+  SiReplit,
+  SiFlask,
+  SiFigma,
+  SiGooglemaps,
+  SiOpenai,
+  SiGooglecloud,
+  SiNextdotjs,
+  SiMicrosoftazure,
+  SiPytorch,
+  SiOpencv,
+  SiAxios,
+  SiHtml5,
+  SiCss3,
+  SiSqlite,
+  SiAutodesk,
+  SiScipy,
+  SiPhp,
+  SiAndroidstudio,
+  SiJson,
+  SiMongodb,
+  SiLatex,
+  SiNumpy,
+  SiPandas,
+  SiScikitlearn,
+  SiCanva,
+  SiJupyter,
+  SiIntellijidea,
+  SiGitlab,
+  SiPostgresql
+} from "react-icons/si";
+
+import {
+  FaFigma,
+  FaNodeJs
+} from "react-icons/fa";
+
+import {
+  IoIosNotificationsOutline
+} from "react-icons/io";
+
+import { TbBrandVscode, TbSql } from "react-icons/tb";
+
+import { IoHardwareChip, IoLogoAndroid, IoLogoFirebase, IoLogoGitlab } from "react-icons/io5";
+
+import { DiCss3, DiJava, DiMsqlServer, DiRuby } from "react-icons/di";
+
+export const resumeLink = "https://drive.google.com/file/d/10jh-GRYOlWP5VyY3bk02TWxmdNubGU4t/view?usp=drive_link";
+export const repoLink = "https://github.com/AryanGwalani";
+
+export const callToAction = "https://www.linkedin.com/in/aryan-gwalani-b14350218/";
+
+export const navLinks = [
+  {
+    id: "skills",
+    title: "Skills & Experience",
+  },
+  {
+    id: "education",
+    title: "Education",
+  },
+  {
+    id: "achievements",
+    title: "Certifications",
+  },
+  {
+    id: "projects",
+    title: "Projects",
+  },
+  {
+    id: "extraCurricular",
+    title: "Extra Curricular",
+  },
+  {
+    id: "contactMe",
+    title: "Contact Me",
+  },
+];
+
+// Add your past academic experiences here
+export const educationList = [
+  {
+    id: "education-1",
+    icon: usc,
+    title: "University of Southern California",
+    degree: "Masters",
+    duration: "August 2024 - May 2026",
+    content1: "I am honing advanced technical skills while embracing diverse cultural and academic experiences.",
+    content2: "Major: Computer Science",
+    content3: "CGPA: 3.50 / 4.00",
+  },
+  {
+    id: "education-2",
+    icon: spit,
+    title: "Sardar Patel Institute of Technology",
+    degree: "Bachelor of Technology",
+    duration: "August 2020 - June 2024",
+    content1: "I laid a strong foundation in programming and problem-solving, actively contributing to innovative projects and campus initiatives.",
+    content2: "Major: Information Technology",
+    content3: "CGPA: 9.22 / 10.00",
+  },
+];
+
+// Add your past achievments here for example - rankings in hackathons/events
+export const achievements = [
+  {
+    id: "a-1",
+    icon: iccnt,
+    event: "The Fifteenth International IEEE Conference on Computing, Communication and Networking Technologies",
+    content2: "One of the Best Presentations",
+    content3: "Novelty Approach on Traffic Prediction",
+    article: "https://ieeexplore.ieee.org/document/10724090",
+    project: "https://drive.google.com/file/d/1vGVh-tspPUBcW4EBLeagiioEhccoaQRM/view?usp=sharing",
+  },
+  {
+    id: "a-3",
+    icon: spit,
+    event: "Sardar Patel Institute of Technology Certificate of Merit",
+    position: "2nd Position",
+    content1: "Secured second position in SY B.Tech. Information Technology during academic year 2021-2022",
+    content2: "Second among 350 students",
+    project: "https://drive.google.com/file/d/1S8gtYR5T-GwfH31KimFW-gLpejI2MGV8/view?usp=sharing",
+  },
+  {
+    id: "a-4",
+    icon: nptel,
+    event: "Swayam NPTEL Leadership and Team Effectiveness",
+    position: "Elite + Silver",
+    content1: "The course offered by IIT Roorkee, provides insights into leadership principles, team dynamics, and decision- making.It covers models of leadership, teamwork, crisis management, and building high - performance teams, applicable across industries.",
+    project: "https://drive.google.com/file/d/1fUMn0jjkDlpaFcl2_kJgpOhsmLiZDy_4/view?usp=sharing",
+  },
+  {
+    id: "a-5",
+    icon: nptel,
+    event: "Swayam NPTEL Social Networks",
+    position: "Elite + Silver",
+    content1: "The IIT Ropar course explores modern networks like friendship networks, online platforms, and the web, using tools such as graph theory, sociology, and game theory. Topics include weak ties, homophily, cascading behaviors, power laws, small-world phenomena, and strategies for virality.",
+    project: "https://drive.google.com/file/d/1VQiCMVHdVJdy2wnrTqM1D5qXfnC0OFaj/view?usp=sharing",
+  },
+  {
+    id: "a-6",
+    icon: icon,
+    event: "Convolutional Neural Networks in Tensorflow",
+    content1: "The course provides an introduction to building and training CNNs for tasks like image recognition. It covers key concepts like convolution, pooling, transfer learning, and advanced architectures, with practical experience using TensorFlow, making it ideal for deep learning enthusiasts.",
+    project: "https://drive.google.com/file/d/1llpvsk1FD4o6Ld9nlTmNrOgd2AA-xkfl/view?usp=sharing",
+  },
+];
+
+// Add your software developments skills here for example - programming languages, frameworks etc.
+export const skills = [
+  {
+    title: "Programming Languages",
+    items: [
+      {
+        id: "pl-2",
+        icon: SiPython,
+        name: "Python",
+      },
+      {
+        id: "pl-3",
+        icon: SiCplusplus,
+        name: "C++",
+      },
+      {
+        id: "pl-6",
+        icon: DiJava,
+        name: "Java",
+      },
+      {
+        id: "pl-7",
+        icon: SiC,
+        name: "C",
+      },
+      {
+        id: "pl-8",
+        icon: AiFillHtml5,
+        name: "HTML",
+      },
+      {
+        id: "pl-9",
+        icon: DiCss3,
+        name: "CSS",
+      },
+      {
+        id: "pl-10",
+        icon: SiJavascript,
+        name: "JavaScript",
+      },
+      {
+        id: "pl-11",
+        icon: TbSql,
+        name: "SQL",
+      },
+      {
+        id: "pl-12",
+        icon: SiLatex,
+        name: "Latex",
+      }
+    ],
+  },
+  {
+    title: "Frameworks/Libraries",
+    items: [
+      {
+        id: "f-1",
+        icon: SiDjango,
+        name: "Django",
+      },
+      {
+        id: "f-2",
+        icon: SiFlask,
+        name: "Flask",
+      },
+      {
+        id: "f-3",
+        icon: SiReact,
+        name: "React",
+      },
+      {
+        id: "f-4",
+        icon: SiBootstrap,
+        name: "Bootstrap",
+      },
+      {
+        id: "f-5",
+        icon: SiTensorflow,
+        name: "Tensorflow",
+      },
+      {
+        id: "f-6",
+        icon: SiNumpy,
+        name: "Numpy",
+      },
+      {
+        id: "f-7",
+        icon: SiFlutter,
+        name: "Flutter",
+      },
+      {
+        id: "f-8",
+        icon: SiKeras,
+        name: "Keras",
+      },
+      {
+        id: "f-9",
+        icon: FaNodeJs,
+        name: "NodeJs",
+      },
+      {
+        id: "f-10",
+        icon: SiPytorch,
+        name: "Pytorch",
+      },
+      {
+        id: "f-11",
+        icon: SiPandas,
+        name: "Pandas",
+      },
+      {
+        id: "f-10",
+        icon: SiScikitlearn,
+        name: "Scikitlearn",
+      },
+    ],
+  },
+  {
+    title: "Tools",
+    items: [
+      {
+        id: "t-1",
+        icon: FaFigma,
+        name: "Figma",
+      },
+      {
+        id: "t-3",
+        icon: SiCanva,
+        name: "Canva",
+      },
+      {
+        id: "t-4",
+        icon: SiVisualstudiocode,
+        name: "VS Code",
+      },
+      {
+        id: "t-5",
+        icon: SiGit,
+        name: "Git",
+      },
+      {
+        id: "t-6",
+        icon: AiFillGithub,
+        name: "GitHub",
+      },
+      {
+        id: "t-7",
+        icon: SiIntellijidea,
+        name: "IntelliJ",
+      },
+      {
+        id: "t-8",
+        icon: SiJupyter,
+        name: "Jupyter",
+      },
+      {
+        id: "t-9",
+        icon: IoLogoGitlab,
+        name: "Gitlab",
+      },
+      {
+        id: "t-9",
+        icon: SiAndroidstudio,
+        name: "AndroidStudio",
+      }
+    ],
+  },
+  {
+    title: "Databases",
+    items: [
+      {
+        id: "t-1",
+        icon: SiMysql,
+        name: "MySQL",
+      },
+      {
+        id: "t-3",
+        icon: SiSqlite,
+        name: "SQLite",
+      },
+      {
+        id: "t-4",
+        icon: SiPostgresql,
+        name: "PostgreSQL",
+      },
+      {
+        id: "t-5",
+        icon: SiMongodb,
+        name: "MongoDB",
+      }
+    ],
+  },
+];
+
+// Add your current/past professional work experience here
+export const experiences = [
+  {
+    organisation: "Marpu Foundation",
+    logo: marpu,
+    positions: [
+      {
+        title: "Writing Intern",
+        duration: "Jun 2023 - Jul 2023",
+        content: [
+          {
+            text: "Researched and wrote compelling blog posts and articles focused on environmental awareness and sustainable practices, helping to educate and inspire readers about critical ecological issues",
+          },
+          {
+            text: "Created well-structured and engaging posts for social media campaigns, driving increased awareness about environmental challenges and promoting eco-friendly solutions.",
+          },
+          {
+            link: "https://drive.google.com/file/d/1oTJdVJwGV9LNwpQKY94rIRPxaBwRsUft/view?usp=sharing"
+          }
+        ],
+      },
+    ],
+  },
+  {
+    organisation: "Indian Institute of Technology Bombay, India",
+    logo: iitbom,
+    positions: [
+      {
+        title: "Research Intern",
+        duration: "Jan 2023 - Jul 2023",
+        content: [
+          {
+            text: "Designed and implemented a lightweight model integrating Discrete Wavelet Transform (DWT) and Shearlet Transform, reducing trainable parameters to just 2,000 compared to millions in state-of-the-art models.",
+          },
+          {
+            text: "Introduced a groundbreaking pipeline for 3D brain MRI analysis, enabling slice-based and volumetric segmentation across multiple views (coronal, sagittal, transverse).",
+          },
+          {
+            text: "Tackled the segmentation of Grey Matter, White Matter, and Cerebrospinal Fluid by addressing class imbalances and designing specialized models for improved accuracy.",
+          },
+          {
+            text: "Built an interactive 3D visualizer and hosted a web platform for real-time brain segmentation, making advanced imaging accessible for medical professionals.",
+          },
+          {
+            text: "Engineered a hybrid loss function combining cross-entropy and Dice loss to improve spatial alignment, class balance, and training stability.",
+          },
+          {
+            text: "Benchmarked and optimized numerous architectures like U-Net, Attention U-Net, and V-Net using a wide range of wavelets and advanced geometric transformations.",
+          },
+          {
+            link: "https://drive.google.com/file/d/1bP9TWDACDuyVh6WJo4BguuBt8fVj6i06/view?usp=sharing",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    organisation: "Jankalyan Multipurpose Education Society",
+    logo: images,
+    positions: [
+      {
+        title: "Business Development Intern",
+        duration: "Jun 2023",
+        content: [
+          {
+            text: "Initiated and managed strategic fundraising campaigns, successfully raising significant funds to aid education and welfare programs for underprivileged communities.",
+          },
+          {
+            link: "https://drive.google.com/file/d/1Uz0Nfr0zofynz4mNw8Nq9OhB1eq__MTU/view?usp=sharing",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    organisation: "D2C Insider",
+    logo: d2c,
+    positions: [
+      {
+        title: "Machine Learning Intern",
+        duration: "Sept 2023 - Feb 2024",
+        content: [
+          {
+            text: "Designed and implemented a natural language processing (NLP)-based chatbot, seamlessly integrating it into the company's website to enhance user interaction and streamline communication.",
+          },
+          {
+            text: "Leveraged advanced machine learning algorithms to restructure recommendation systems, achieving a 20% increase in customer satisfaction and reducing response time by 15%.",
+          },
+          {
+            text: "Worked closely with a cross-functional team to develop and deploy machine learning models, showcasing both theoretical knowledge and practical problem-solving abilities.",
+          },
+        ],
+      },
+    ],
+  }
+];
+
+// Add information about all the projects to be listed out in your portfolio
+export const projects = [
+  {
+    id: "project-1",
+    title: "Yogify",
+    github: "https://github.com/AryanGwalani/Yogify",
+    image: yogify,
+    content:
+      "Developed an AI-powered yoga posture detection app integrating real-time body landmark detection and pose accuracy analysis, featuring auto- tracking to confirm poses, calculate accuracy, set timers, and incorporate speech recognition, enhancing user interaction and experience.",
+    stack: [
+      {
+        id: "icon-1",
+        icon: IoLogoFirebase,
+        name: "Firebase"
+      },
+      {
+        id: "icon-2",
+        icon: SiPython,
+        name: "Python"
+      },
+      {
+        id: "icon-3",
+        icon: SiOpencv,
+        name: "OpenCV"
+      },
+      {
+        id: "icon-4",
+        icon: SiGooglecloud,
+        name: "Google Cloud Platform"
+      },
+      {
+        id: "icon-5",
+        icon: SiFlask,
+        name: "Flask"
+      },
+      {
+        id: "icon-5",
+        icon: DiJava,
+        name: "Java"
+      },
+    ],
+  },
+  {
+    id: "project-2",
+    title: "Unlocking The Streets",
+    github: "https://github.com/AryanGwalani/Traffic-Congestion-Prediction-and-Management",
+    link: "https://ieeexplore.ieee.org/document/10724090",
+    image: traffic,
+    content:
+      "Developed an intelligent traffic congestion prediction and management system using machine learning, achieving 85.2% accuracy in forecasting urban traffic patterns. Integrated V2I communication protocols and SUMO simulations, optimizing real-time traffic flow with 91.7% accuracy and reducing travel times in urban environments.",
+    stack: [
+      {
+        id: "icon-1",
+        icon: SiPython,
+        name: "Python"
+      },
+      {
+        id: "icon-2",
+        icon: SiReact,
+        name: "React"
+      },
+      {
+        id: "icon-3",
+        icon: SiJavascript,
+        name: "Javascript"
+      },
+      {
+        id: "icon-4",
+        icon: SiGooglemaps,
+        name: "Google Maps API"
+      },
+      {
+        id: "icon-4",
+        icon: SiTensorflow,
+        name: "Tensorflow"
+      },
+    ],
+  },
+  {
+    id: "project-3",
+    title: "EyeSpy Analytics",
+    link: "https://drive.google.com/file/d/1F2FPzlZjEXN_ykNxEno5DR76bRGRKkQb/view?usp=sharing",
+    image: cctv,
+    content:
+      "Innovated an advanced, cloud-based CCTV analytics solution incorporating distributed networks for real-time anomaly detection, classification, and multi- camera tracking, elevating public safety by reducing response times and augmenting emergency response capabilities.",
+    stack: [
+      {
+        id: "icon-8",
+        icon: SiPython,
+        name: "Python"
+      },
+      {
+        id: "icon-3",
+        icon: SiJavascript,
+        name: "Javascript"
+      },
+      {
+        id: "icon-4",
+        icon: SiGooglecloud,
+        name: "Google Cloud"
+      },
+      {
+        id: "icon-5",
+        icon: SiSqlite,
+        name: "SQLite"
+      },
+    ],
+  },
+  {
+    id: "project-4",
+    title: "5G Communication",
+    link: "https://ieeexplore.ieee.org/document/10578485",
+    image: antenna,
+    content:
+      "Designed and simulated innovative microstrip antenna arrays for 5G applications, securing superior gain (12.36 dBi) and return loss(-19.2 dB) through strategic optimization of H- slots and array configurations, resulting in increased directivity and elevated communication efficiency.",
+    stack: [
+      {
+        id: "icon-1",
+        icon: SiAutodesk,
+        name: "React"
+      },
+      {
+        id: "icon-5",
+        icon: IoHardwareChip,
+        name: "HardwareChip"
+      },
+      {
+        id: "icon-6",
+        icon: SiJavascript,
+        name: "Javascript"
+      },
+      {
+        id: "icon-7",
+        icon: SiScipy,
+        name: "Scipy"
+      },
+      {
+        id: "icon-8",
+        icon: SiPython,
+        name: "Python"
+      },
+    ],
+  },
+  {
+    id: "project-5",
+    title: "InsightMath",
+    github: "https://github.com/AryanGwalani/Insightmaths?tab=readme-ov-file",
+    image: maths,
+    content:
+      "An inclusive maths learning platform designed specifically for visually impaired students.It leverages AI- driven audio instructions, tactile feedback, and interactive exercises to provide an accessible and personalized learning experience.The platform ensures that students can engage with mathsematical concepts effectively, fostering confidence and independence.",
+    stack: [
+      {
+        id: "icon-1",
+        icon: SiReact,
+        name: "React"
+      },
+      {
+        id: "icon-3",
+        icon: SiAxios,
+        name: "Axios"
+      },
+      {
+        id: "icon-4",
+        icon: SiHtml5,
+        name: "HTML"
+      },
+      {
+        id: "icon-5",
+        icon: SiCss3,
+        name: "CSS"
+      },
+      {
+        id: "icon-6",
+        icon: SiFlask,
+        name: "Flask"
+      },
+      {
+        id: "icon-7",
+        icon: SiOpenai,
+        name: "OpenAI"
+      },
+      {
+        id: "icon-8",
+        icon: SiPython,
+        name: "Python"
+      },
+    ],
+  },
+  {
+    id: "project-6",
+    title: "Resort Management System",
+    github: "https://github.com/AryanGwalani/Resort-Management-System",
+    image: resort,
+    content:
+      "This application features an intuitive interface for managing room bookings, guest information, and payments. The system provides real-time room availability updates and ensures secure transactions through a robust backend. By automating key processes, it enhances operational efficiency and improves the guest experience, making it an ideal solution for modern resorts.",
+    stack: [
+      {
+        id: "icon-1",
+        icon: SiHtml5,
+        name: "HTML"
+      },
+      {
+        id: "icon-2",
+        icon: SiCss3,
+        name: "CSS"
+      },
+      {
+        id: "icon-3",
+        icon: SiJavascript,
+        name: "JavaScript"
+      },
+      {
+        id: "icon-4",
+        icon: SiPhp,
+        name: "Php"
+      },
+      {
+        id: "icon-5",
+        icon: SiMysql,
+        name: "MySQL"
+      },
+    ],
+  },
+  {
+    id: "project-7",
+    title: "WeatherApp",
+    link: "https://drive.google.com/file/d/1cZU8hBDyoPlc0fXCaFHa9ZP5pobS2bqi/view?usp=sharing",
+    image: weather,
+    content:
+      "From real-time summaries to detailed forecasts displayed through dynamic graphs, every feature is crafted for a seamless user experience. Search for cities effortlessly with autocomplete, pin your favorites, and share the day’s weather with a single tap on Twitter. Backed by a powerful Node.js service and built with meticulous attention to detail, it ensures reliability, style, and precision in every interaction.",
+    stack: [
+      {
+        id: "icon-1",
+        icon: IoLogoAndroid,
+        name: "Android APK"
+      },
+      {
+        id: "icon-2",
+        icon: SiAndroidstudio,
+        name: "Android Studio"
+      },
+      {
+        id: "icon-3",
+        icon: SiJson,
+        name: "JSON"
+      },
+      {
+        id: "icon-4",
+        icon: FaNodeJs,
+        name: "NodeJS"
+      },
+      {
+        id: "icon-5",
+        icon: SiMongodb,
+        name: "MongoDB"
+      },
+      {
+        id: "icon-6",
+        icon: SiGooglemaps,
+        name: "Google Maps API"
+      },
+    ],
+  },
+];
+
+// Add links to blogs here
+export const blogPosts = [
+  {
+    id: "post-1",
+    title: "Blog Post 01 - Title",
+    link: "#",
+    date: new Date().toLocaleDateString(), // Can be edited to any string format
+    image: "https://via.placeholder.com/600/92c952",
+    tags: [
+      {
+        id: "tag-1",
+        name: "tag 01"
+      },
+      {
+        id: "tag-2",
+        name: "tag 03"
+      },
+      {
+        id: "tag-3",
+        name: "tag 03"
+      },
+    ],
+  },
+  {
+    id: "post-2",
+    title: "Blog Post 02 - Title",
+    link: "#",
+    date: new Date().toLocaleDateString(),
+    image: "https://via.placeholder.com/600/d32776",
+    tags: [
+      {
+        id: "tag-1",
+        name: "tag 01"
+      },
+      {
+        id: "tag-2",
+        name: "tag 03"
+      },
+      {
+        id: "tag-3",
+        name: "tag 03"
+      },
+    ],
+  },
+  {
+    id: "post-3",
+    title: "Blog Post 03 - Title",
+    link: "#",
+    date: new Date().toLocaleDateString(),
+    image: "https://via.placeholder.com/600/771796",
+    tags: [
+      {
+        id: "tag-1",
+        name: "tag 01"
+      },
+      {
+        id: "tag-2",
+        name: "tag 03"
+      },
+      {
+        id: "tag-3",
+        name: "tag 03"
+      },
+    ],
+  },
+];
+
+// Highlight your GitHub stats like - Organisation, Issues Opened, Pull Requests etc.
+export const stats = [
+  {
+    id: "stats-1",
+    title: "Organisations",
+    value: "2+",
+  },
+  {
+    id: "stats-2",
+    title: "Issues Opened",
+    value: "6+",
+  },
+  {
+    id: "stats-3",
+    title: "Pull Requests",
+    value: "6+",
+  },
+];
+
+// List out the extra curricular activities you have induldged in like - student clubs, joining research groups etc.
+export const extraCurricular = [
+  {
+    id: 1,
+    organisation: 'J.P. Morgan "College to Corporate" Program',
+    duration: "Feb 2022 - May 2022",
+    content: [
+      {
+        text: "Gained corporate-level technical skills through a competitive, merit-based program.",
+      },
+      {
+        text: "Advanced knowledge in Python, Alteryx, and applied machine learning for real-world applications.",
+      },
+      {
+        text: "Developed problem-solving skills through a curriculum bridging academics and corporate needs.",
+      }
+    ],
+    logo: jpmorg,
+  },
+  {
+    id: 2,
+    organisation: "Oculus SPIT, IPL Auction",
+    title: "Head of Marketing",
+    duration: "Dec 2021 - Apr 2022",
+    content: [
+      {
+        text: "Led promotional campaigns utilizing social media, email marketing, and campus outreach to boost event participation.",
+      },
+      {
+        text: "Executed marketing strategies by managing sponsorships, budgets, and event planning for successful outcomes.",
+      },
+      {
+        text: "Secured sponsorships and optimized budgets, ensuring efficient allocation of resources to meet event goals.",
+      },
+    ],
+    logo: ocu1,
+  },
+  {
+    id: 3,
+    organisation: "Oculus SPIT, Techrace",
+    title: "Head of Event",
+    duration: "Nov 2022 - Mar 2023",
+    content: [
+      {
+        text: "Led a team to organize and execute a highly engaging treasure hunt, overseeing logistics, app development, and smooth operations.",
+      },
+      {
+        text: "Directed budgeting and resource allocation, ensuring the event's financial and operational success.",
+      },
+      {
+        text: "Collaborated with participants, vendors, and team members to deliver a seamless and impactful event experience.",
+      },
+    ],
+    logo: ocu2,
+  },
+];
+
+// Links to your social media profiles
+export const socialMedia = [
+  {
+    id: "social-media-1",
+    icon: AiFillLinkedin,
+    link: "https://www.linkedin.com/in/aryan-gwalani-b14350218/",
+  },
+  {
+    id: "social-media-2",
+    icon: AiFillGithub,
+    link: "https://github.com/AryanGwalani",
+  },
+  {
+    id: "social-media-4",
+    icon: SiLeetcode,
+    link: "https://leetcode.com/u/arygwala/",
+  },
+  {
+    id: "social-media-5",
+    icon: AiFillInstagram,
+    link: "https://www.instagram.com/aryangwalani6985/?hl=en",
+  },
+];
+
+// Your professional summary
+export const aboutMe = {
+  name: "Aryan Gwalani",
+  githubUsername: 'AryanGwalani',
+  tagLine: "MS CS student @USC | Ex-Intern @Indian Institute of Technology Bombay | Machine learning and Data Science Enthusiast",
+  intro: "A visionary and driven individual who thrives on solving complex problems through innovative technology. "
+}
+
+// The maximum number of PRs to be displayed in the Open Source Contributions section.
+export const itemsToFetch = 20;
+
+// Add names of GitHub repos you'd like to display open source contributions from in the 'org/repo' format. 
+export const includedRepos = ['publiclab/plots2', 'zulip/zulip', 'paritytech/polkadot-sdk'];
