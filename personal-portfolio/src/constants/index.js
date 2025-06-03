@@ -124,7 +124,7 @@ import { IoHardwareChip, IoLogoAndroid, IoLogoFirebase, IoLogoGitlab } from "rea
 
 import { DiCss3, DiJava, DiMsqlServer, DiRuby } from "react-icons/di";
 
-export const resumeLink = "https://drive.google.com/file/d/10jh-GRYOlWP5VyY3bk02TWxmdNubGU4t/view?usp=drive_link";
+export const resumeLink = "https://drive.google.com/file/d/1gXEa-8fzpM8aouRsi6JBDrPFLblEf2vj/view?usp=sharing";
 export const repoLink = "https://github.com/AryanGwalani";
 
 export const callToAction = "https://www.linkedin.com/in/aryan-gwalani-b14350218/";
