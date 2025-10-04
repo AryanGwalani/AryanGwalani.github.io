@@ -166,7 +166,7 @@ export const educationList = [
     duration: "August 2024 - May 2026",
     content1: "I am honing advanced technical skills while embracing diverse cultural and academic experiences.",
     content2: "Major: Computer Science",
-    content3: "CGPA: 3.50 / 4.00",
+    content3: "CGPA: 3.67 / 4.00",
   },
   {
     id: "education-2",
