@@ -662,7 +662,7 @@ export const projects = [
   {
     id: "project-5",
     title: "InsightMath",
-    github: "https://github.com/AryanGwalani/Insightmaths?tab=readme-ov-file",
+    github: "https://github.com/AryanGwalani/InsightMath",
     image: maths,
     content:
       "An inclusive maths learning platform designed specifically for visually impaired students.It leverages AI- driven audio instructions, tactile feedback, and interactive exercises to provide an accessible and personalized learning experience.The platform ensures that students can engage with mathsematical concepts effectively, fostering confidence and independence.",
