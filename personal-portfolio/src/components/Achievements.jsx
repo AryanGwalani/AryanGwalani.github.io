@@ -9,12 +9,12 @@ const Achievements = () => {
 
   return (
     <section
-      className="bg-primary overflow-hidden text-slate-900 mt-5 md:mt-10 relative"
+      className="bg-primary overflow-hidden text-slate-900 mb-16 relative"
       id="achievements"
     >
       <div className={`bg-primary ${styles.flexCenter} ${styles.paddingX}`}>
         <div className={`${styles.boxWidth}`}>
-          <h1 className="flex-1 font-poppins font-semibold ss:text-[55px] text-[45px] text-slate-900 ss:leading-[80px] leading-[80px]">
+          <h1 className="flex-1 font-poppins font-semibold ss:text-[55px] text-[45px] text-slate-900 leading-tight mb-8">
             Certifications
           </h1>
         </div>
@@ -22,7 +22,7 @@ const Achievements = () => {
       <div className="absolute z-[0] w-[60%] h-[60%] -left-[50%] rounded-full blue__gradient bottom-40" />
       <div className={`bg-primary ${styles.flexCenter} ${styles.paddingX}`}>
         <div className={`${styles.boxWidth} overflow-hidden`}>
-          <div className="my-20">
+          <div className="mb-8">
             <div
               ref={containerRef}
               className="flex overflow-x-auto no-scrollbar space-x-6"

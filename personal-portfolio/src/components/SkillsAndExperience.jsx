@@ -1,130 +1,142 @@
 import React from "react";
 import { experiences, skills } from "../constants";
-import { layout } from "../style";
 import { motion } from "framer-motion";
 
-export const SkillIcon = ({ icon, name }) => {
-  return (
-    <div className="flex flex-col">
-      <span className="text-slate-700 text-[30px] hover:text-blue-600">
+export const SkillIcon = ({ icon, name }) => (
+  <div className="flex items-center gap-1.5 bg-white border border-[#E2D5C8] rounded-full px-3 py-1.5 cursor-default hover:border-[#3D2B1F] hover:shadow-sm transition-all duration-200 group">
+    {icon && (
+      <span className="text-[17px] text-[#7B5547] group-hover:text-[#3D2B1F] transition-colors duration-200">
         {React.createElement(icon)}
       </span>
-      <p className="font-poppins text-slate-500 text-[12px] mt-2">{name}</p>
-    </div>
-  );
-};
+    )}
+    <span className="font-poppins text-[12px] font-medium text-slate-600 group-hover:text-[#3D2B1F] transition-colors duration-200 whitespace-nowrap">
+      {name}
+    </span>
+  </div>
+);
 
-const SkillCard = (props) => {
-  return (
-    <motion.div
-      whileInView={{ y: [-20, 0], opacity: [0, 1] }}
-      transition={{ duration: 1 }}
-      className="mt-4 mb-6 border-l border-gray-200 dark:border-gray-700 mx-4"
-    >
-      <div className="relative w-3 h-3 bg-gray-200 rounded-full top-5 right-[6.2px] border dark:border-gray-900 dark:bg-gray-700"></div>
-      <div className="flex flex-row items-center mb-6 ml-6">
-        <h4 className="font-poppins font-semibold text-[20px] text-gradient leading-[32px]">
-          {props.title}
-        </h4>
-      </div>
-      <div className="grid grid-cols-3 gap-8 ml-8">
-        {props.items.map((item, index) => (
-          <SkillIcon key={item.id} index={index} {...item} />
-        ))}
-      </div>
-    </motion.div>
-  );
-};
-
-const Content = ({ text, link }) => {
-  return (
-    <div>
-      <p className="font-poppins font-normal text-[14px] text-slate-600 mt-4">
-        {text}
-        {link && (
-          <a
-            href={link}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="ml-2 text-blue-600 underline hover:text-blue-700"
-          >
-            (View Document)
-          </a>
-        )}
-      </p>
-    </div>
-  );
-};
-
-
-const ExperienceCard = (props) => {
-  return (
-    <motion.div
-      whileInView={{ y: [-20, 0], opacity: [0, 1] }}
-      transition={{ duration: 1 }}
-    >
-      <div className="flex flex-row items-center mb-6">
-        <img
-          src={props.logo}
-          alt={props.organisation}
-          className="w-[52px] h-[52px] rounded-full z-[2]"
-        />
-        <h4 className="font-poppins font-semibold text-[20px] text-gradient leading-[32px] ml-2">
-          {props.organisation}
-        </h4>
-      </div>
-      <ol className="relative border-l border-gray-200 dark:border-gray-700 ml-6">
-        {props.positions.map((position, index) => (
-          <li
-            key={index}
-            className={`${index === props.positions.length - 1 ? "mb-0" : "mb-4"
-              } ml-4`}
-          >
-            <div className="absolute w-3 h-3 bg-blue-200 rounded-full mt-1.5 -left-1.5 border border-blue-300"></div>
-            <h3 className="text-lg font-semibold text-blue-700">
-              {position.title}
-            </h3>
-            <time className="mb-1 text-sm font-normal leading-none text-gray-400 dark:text-gray-500">
-              {position.duration}
-            </time>
-            {position.content.map((info, index) => (
-              <Content key={index} index={index} {...info} />
+const SkillsSection = () => (
+  <div className="mb-14">
+    <div className="space-y-6">
+      {skills.map((category, index) => (
+        <motion.div
+          key={index}
+          whileInView={{ x: [-24, 0], opacity: [0, 1] }}
+          transition={{ duration: 0.45, delay: index * 0.07 }}
+          className="flex flex-col ss:flex-row ss:items-start gap-3"
+        >
+          <div className="ss:w-56 flex-shrink-0">
+            <span className="inline-block font-poppins text-[13px] font-bold uppercase tracking-wide text-white bg-[#3D2B1F] px-4 py-1.5 rounded-full">
+              {category.title}
+            </span>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {category.items.map((item) => (
+              <SkillIcon key={item.id} {...item} />
             ))}
-            <p className="mb-4 text-base font-normal text-gray-500 dark:text-gray-400"></p>
-          </li>
-        ))}
-      </ol>
-    </motion.div>
-  );
-};
-
-const SkillsAndExperience = () => {
-  return (
-    <section id="skills" className="mb-12">
-      <h1 className="flex-1 font-poppins font-semibold ss:text-[55px] text-[45px] text-slate-900 ss:leading-[80px] leading-[80px]">
-        Skills & Experience
-      </h1>
-      <div
-        className={layout.section}
-      // whileInView={{ y: [-20, 0], opacity: [0, 1] }}
-      // transition={{ duration: 0.5 }}
-      >
-        {/* Skills */}
-        <motion.div className={`ml-2 mb-6 ${layout.sectionInfo}`}>
-          {skills.map((skill, index) => (
-            <SkillCard key={index} index={index} {...skill} />
-          ))}
+          </div>
         </motion.div>
+      ))}
+    </div>
+  </div>
+);
 
-        {/* Experience */}
-        <motion.div className="flex flex-1 items-center justify-start flex-col">
-          {experiences.map((exp, index) => (
-            <ExperienceCard key={index} index={index} {...exp} />
-          ))}
-        </motion.div>
-      </div>
-    </section>
-  );
-};
+const BulletDot = () => (
+  <svg
+    className="mt-[6px] flex-shrink-0"
+    width="6"
+    height="6"
+    viewBox="0 0 6 6"
+    fill="#7B5547"
+  >
+    <circle cx="3" cy="3" r="3" />
+  </svg>
+);
+
+const ExperienceCard = ({ organisation, logo, positions }, index) => (
+  <motion.div
+    whileInView={{ y: [24, 0], opacity: [0, 1] }}
+    transition={{ duration: 0.5, delay: index * 0.1 }}
+    className="mb-5 bg-white rounded-2xl border border-[#E2D5C8] shadow-sm overflow-hidden"
+  >
+    {/* Company header */}
+    <div className="flex items-center gap-4 px-6 py-4 bg-[#FAF7F2] border-b border-[#EDE5DA]">
+      <img
+        src={logo}
+        alt={organisation}
+        className="w-11 h-11 rounded-full object-contain bg-white border border-[#E2D5C8] flex-shrink-0 p-0.5"
+      />
+      <h3 className="font-poppins font-semibold text-[17px] text-gradient leading-snug">
+        {organisation}
+      </h3>
+    </div>
+
+    {/* Positions */}
+    <div className="px-6 py-5 space-y-6">
+      {positions.map((position, i) => (
+        <div
+          key={i}
+          className={
+            i !== positions.length - 1
+              ? "pb-6 border-b border-[#F0EAE2]"
+              : ""
+          }
+        >
+          <div className="flex flex-wrap items-center gap-3 mb-3">
+            <span className="font-poppins font-semibold text-[15px] text-[#3D2B1F]">
+              {position.title}
+            </span>
+            <span className="font-poppins text-[11px] font-semibold text-[#7A5C3E] bg-[#FEF3E7] border border-[#D4B896] px-3 py-0.5 rounded-full">
+              {position.duration}
+            </span>
+          </div>
+          <ul className="space-y-2">
+            {position.content.map((info, j) =>
+              info.text ? (
+                <li key={j} className="flex items-start gap-2">
+                  <BulletDot />
+                  <p className="font-poppins text-[13px] text-slate-600 leading-relaxed">
+                    {info.text}
+                  </p>
+                </li>
+              ) : info.link ? (
+                <li key={j} className="mt-2">
+                  <a
+                    href={info.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 font-poppins text-[12px] font-semibold text-[#3D2B1F] hover:text-[#7B5547] underline underline-offset-2 transition-colors duration-150"
+                  >
+                    View Certificate →
+                  </a>
+                </li>
+              ) : null
+            )}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </motion.div>
+);
+
+const SkillsAndExperience = () => (
+  <section id="skills" className="mb-16">
+    <h1 className="font-poppins font-semibold ss:text-[55px] text-[45px] text-slate-900 leading-tight mb-8">
+      Technical Skills
+    </h1>
+    <div className="mb-16">
+      <SkillsSection />
+    </div>
+
+    <h1 id="experience" className="font-poppins font-semibold ss:text-[55px] text-[45px] text-slate-900 leading-tight mb-8">
+      Experience
+    </h1>
+    <div>
+      {experiences.map((exp, index) => (
+        <ExperienceCard key={index} index={index} {...exp} />
+      ))}
+    </div>
+  </section>
+);
 
 export default SkillsAndExperience;

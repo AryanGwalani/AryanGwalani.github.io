@@ -61,8 +61,8 @@ const ExtraCurricularCard = (props) => {
 
 const ExtraCurricular = () => {
   return (
-    <section id="extraCurricular">
-      <h1 className="flex-1 font-poppins font-semibold ss:text-[55px] text-[45px] text-slate-900 ss:leading-[80px] leading-[80px]">
+    <section id="extraCurricular" className="mb-16">
+      <h1 className="flex-1 font-poppins font-semibold ss:text-[55px] text-[45px] text-slate-900 leading-tight mb-8">
         Extra Curricular
       </h1>
 

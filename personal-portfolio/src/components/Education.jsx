@@ -48,12 +48,12 @@ const FeatureCard = ({ icon, title, subtitle, degree, duration, gpa, achievement
 
 const Education = () => {
   return (
-    <section id="education" className="mb-12">
-      <h1 className="flex-1 font-poppins font-semibold ss:text-[55px] text-[45px] text-slate-900 ss:leading-[80px] leading-[80px]">
+    <section id="education" className="mb-16">
+      <h1 className="flex-1 font-poppins font-semibold ss:text-[55px] text-[45px] text-slate-900 leading-tight mb-8">
         Education
       </h1>
       <motion.div
-        className={layout.sectionReverse}
+        className="flex md:flex-row flex-col-reverse"
         whileInView={{ x: [-60, 0], opacity: [0, 1] }}
         transition={{ duration: 1 }}
       >

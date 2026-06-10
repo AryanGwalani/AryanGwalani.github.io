@@ -76,12 +76,12 @@ const Project = (props) => {
 
 const Projects = () => {
   return (
-    <section id="projects">
-      <h1 className="flex-1 font-poppins font-semibold ss:text-[55px] text-[45px] text-slate-900 ss:leading-[80px] leading-[80px]">
+    <section id="projects" className="mb-16">
+      <h1 className="flex-1 font-poppins font-semibold ss:text-[55px] text-[45px] text-slate-900 leading-tight mb-8">
         Projects
       </h1>
 
-      <div className="container px-2 py-10 mx-auto mb-8">
+      <div className="container px-2 mx-auto mb-8">
         <div className="grid grid-cols-1 gap-8 mt-8 md:mt-16 md:grid-cols-2">
           {projects.map((project, index) => (
             <Project key={project.id} index={index} {...project} />

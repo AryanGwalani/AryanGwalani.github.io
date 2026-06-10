@@ -23,7 +23,7 @@ const Navbar = () => {
             className={`font-poppins
             font-normal
             cursor-pointer
-            text-[16px]
+            text-[13px]
             ${index === navLinks.length - 1 ? "mr-0" : "mr-6"}
             text-slate-200 px-3 py-1 rounded-md
             hover:bg-[#FAF7F2] hover:text-[#3D2B1F] transition-colors duration-200`}
@@ -58,7 +58,7 @@ const Navbar = () => {
                 className={`font-poppins
                 font-normal
                 cursor-pointer
-                text-[16px]
+                text-[13px]
                 ${index === navLinks.length - 1 ? "mb-0" : "mb-4"}
                 text-slate-200`}
               >

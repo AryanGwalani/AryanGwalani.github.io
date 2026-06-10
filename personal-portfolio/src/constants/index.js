@@ -70,7 +70,6 @@ import {
   SiMysql,
   SiSolidity,
   SiNetlify,
-  SiChartdotjs,
   SiVite,
   SiArduino,
   SiWeb3Dotjs,
@@ -106,7 +105,16 @@ import {
   SiJupyter,
   SiIntellijidea,
   SiGitlab,
-  SiPostgresql
+  SiPostgresql,
+  SiDocker,
+  SiKubernetes,
+  SiAmazonaws,
+  SiAmazondynamodb,
+  SiTableau,
+  SiR,
+  SiKotlin,
+  SiLinux,
+  SiPlotly,
 } from "react-icons/si";
 
 import {
@@ -136,7 +144,11 @@ export const navLinks = [
   },
   {
     id: "skills",
-    title: "Skills & Experience",
+    title: "Technical Skills",
+  },
+  {
+    id: "experience",
+    title: "Experience",
   },
   {
     id: "achievements",
@@ -175,7 +187,7 @@ export const educationList = [
     subtitle: "University of Mumbai",
     degree: "Bachelor of Technology in Information Technology",
     duration: "Dec 2020 – May 2024  ·  Mumbai, India",
-    gpa: "GPA: 9.22 / 10.00",
+    gpa: "GPA: 3.69 / 4.00",
     achievement: "🏆 Ranked 2nd in B.Tech",
     coursework: "Operating Systems · Software Engineering · Distributed Computing · User Experience Design · Machine Learning",
   },
@@ -229,220 +241,74 @@ export const achievements = [
 // Add your software developments skills here for example - programming languages, frameworks etc.
 export const skills = [
   {
-    title: "Programming Languages",
+    title: "Languages",
     items: [
-      {
-        id: "pl-2",
-        icon: SiPython,
-        name: "Python",
-      },
-      {
-        id: "pl-3",
-        icon: SiCplusplus,
-        name: "C++",
-      },
-      {
-        id: "pl-6",
-        icon: DiJava,
-        name: "Java",
-      },
-      {
-        id: "pl-7",
-        icon: SiC,
-        name: "C",
-      },
-      {
-        id: "pl-8",
-        icon: AiFillHtml5,
-        name: "HTML",
-      },
-      {
-        id: "pl-9",
-        icon: DiCss3,
-        name: "CSS",
-      },
-      {
-        id: "pl-10",
-        icon: SiJavascript,
-        name: "JavaScript",
-      },
-      {
-        id: "pl-11",
-        icon: TbSql,
-        name: "SQL",
-      },
-      {
-        id: "pl-12",
-        icon: SiLatex,
-        name: "Latex",
-      }
+      { id: "lang-1", icon: SiPython, name: "Python" },
+      { id: "lang-2", icon: DiJava, name: "Java" },
+      { id: "lang-3", icon: SiJavascript, name: "JavaScript" },
+      { id: "lang-4", icon: SiCplusplus, name: "C++" },
+      { id: "lang-5", icon: TbSql, name: "SQL" },
+      { id: "lang-6", icon: null, name: "MATLAB" },
+      { id: "lang-7", icon: SiR, name: "R" },
     ],
   },
   {
-    title: "Frameworks/Libraries",
+    title: "Machine Learning & Data",
     items: [
-      {
-        id: "f-1",
-        icon: SiDjango,
-        name: "Django",
-      },
-      {
-        id: "f-2",
-        icon: SiFlask,
-        name: "Flask",
-      },
-      {
-        id: "f-3",
-        icon: SiReact,
-        name: "React",
-      },
-      {
-        id: "f-4",
-        icon: SiBootstrap,
-        name: "Bootstrap",
-      },
-      {
-        id: "f-5",
-        icon: SiTensorflow,
-        name: "Tensorflow",
-      },
-      {
-        id: "f-6",
-        icon: SiNumpy,
-        name: "Numpy",
-      },
-      {
-        id: "f-7",
-        icon: SiFlutter,
-        name: "Flutter",
-      },
-      {
-        id: "f-8",
-        icon: SiKeras,
-        name: "Keras",
-      },
-      {
-        id: "f-9",
-        icon: FaNodeJs,
-        name: "NodeJs",
-      },
-      {
-        id: "f-10",
-        icon: SiPytorch,
-        name: "Pytorch",
-      },
-      {
-        id: "f-11",
-        icon: SiPandas,
-        name: "Pandas",
-      },
-      {
-        id: "f-10",
-        icon: SiScikitlearn,
-        name: "Scikitlearn",
-      },
+      { id: "ml-1", icon: SiPytorch, name: "PyTorch" },
+      { id: "ml-2", icon: SiTensorflow, name: "TensorFlow" },
+      { id: "ml-3", icon: SiKeras, name: "Keras" },
+      { id: "ml-4", icon: SiScikitlearn, name: "Scikit-learn" },
+      { id: "ml-5", icon: SiPandas, name: "Pandas" },
+      { id: "ml-6", icon: SiNumpy, name: "NumPy" },
+      { id: "ml-7", icon: SiOpencv, name: "OpenCV" },
+      { id: "ml-8", icon: null, name: "Matplotlib" },
+      { id: "ml-9", icon: null, name: "Seaborn" },
+      { id: "ml-10", icon: SiPlotly, name: "Plotly" },
+      { id: "ml-11", icon: null, name: "NLTK" },
     ],
   },
   {
-    title: "Tools",
+    title: "Web & App Frameworks",
     items: [
-      {
-        id: "t-1",
-        icon: FaFigma,
-        name: "Figma",
-      },
-      {
-        id: "t-3",
-        icon: SiCanva,
-        name: "Canva",
-      },
-      {
-        id: "t-4",
-        icon: SiVisualstudiocode,
-        name: "VS Code",
-      },
-      {
-        id: "t-5",
-        icon: SiGit,
-        name: "Git",
-      },
-      {
-        id: "t-6",
-        icon: AiFillGithub,
-        name: "GitHub",
-      },
-      {
-        id: "t-7",
-        icon: SiIntellijidea,
-        name: "IntelliJ",
-      },
-      {
-        id: "t-8",
-        icon: SiJupyter,
-        name: "Jupyter",
-      },
-      {
-        id: "t-9",
-        icon: IoLogoGitlab,
-        name: "Gitlab",
-      },
-      {
-        id: "t-9",
-        icon: SiAndroidstudio,
-        name: "AndroidStudio",
-      }
+      { id: "web-1", icon: SiDjango, name: "Django" },
+      { id: "web-2", icon: SiFlask, name: "Flask" },
+      { id: "web-3", icon: FaNodeJs, name: "Node.js" },
+      { id: "web-4", icon: SiReact, name: "React" },
+      { id: "web-5", icon: SiNextdotjs, name: "Next.js" },
+      { id: "web-6", icon: SiKotlin, name: "Kotlin (Android)" },
+      { id: "web-7", icon: SiTailwindcss, name: "Tailwind CSS" },
     ],
   },
   {
-    title: "Databases",
+    title: "DevOps & Cloud Tools",
     items: [
-      {
-        id: "t-1",
-        icon: SiMysql,
-        name: "MySQL",
-      },
-      {
-        id: "t-3",
-        icon: SiSqlite,
-        name: "SQLite",
-      },
-      {
-        id: "t-4",
-        icon: SiPostgresql,
-        name: "PostgreSQL",
-      },
-      {
-        id: "t-5",
-        icon: SiMongodb,
-        name: "MongoDB",
-      }
+      { id: "cloud-1", icon: SiGit, name: "Git" },
+      { id: "cloud-2", icon: SiGooglecloud, name: "GCP" },
+      { id: "cloud-3", icon: SiPostman, name: "Postman" },
+      { id: "cloud-4", icon: SiLinux, name: "Linux" },
+      { id: "cloud-5", icon: SiMicrosoftazure, name: "Azure" },
+      { id: "cloud-6", icon: SiDocker, name: "Docker" },
+      { id: "cloud-7", icon: SiKubernetes, name: "Kubernetes" },
+      { id: "cloud-8", icon: SiAmazonaws, name: "AWS" },
+    ],
+  },
+  {
+    title: "Databases & Visualization",
+    items: [
+      { id: "db-1", icon: SiMysql, name: "MySQL" },
+      { id: "db-2", icon: SiPostgresql, name: "PostgreSQL" },
+      { id: "db-3", icon: SiMongodb, name: "MongoDB" },
+      { id: "db-4", icon: SiAmazondynamodb, name: "DynamoDB" },
+      { id: "db-5", icon: IoLogoFirebase, name: "Firebase" },
+      { id: "db-6", icon: SiTableau, name: "Tableau" },
+      { id: "db-7", icon: null, name: "Power BI" },
     ],
   },
 ];
 
 // Add your current/past professional work experience here
 export const experiences = [
-  {
-    organisation: "Marpu Foundation",
-    logo: marpu,
-    positions: [
-      {
-        title: "Writing Intern",
-        duration: "Jun 2023 - Jul 2023",
-        content: [
-          {
-            text: "Researched and wrote compelling blog posts and articles focused on environmental awareness and sustainable practices, helping to educate and inspire readers about critical ecological issues",
-          },
-          {
-            text: "Created well-structured and engaging posts for social media campaigns, driving increased awareness about environmental challenges and promoting eco-friendly solutions.",
-          },
-          {
-            link: "https://drive.google.com/file/d/1oTJdVJwGV9LNwpQKY94rIRPxaBwRsUft/view?usp=sharing"
-          }
-        ],
-      },
-    ],
-  },
   {
     organisation: "Indian Institute of Technology Bombay, India",
     logo: iitbom,
@@ -471,24 +337,6 @@ export const experiences = [
           },
           {
             link: "https://drive.google.com/file/d/1bP9TWDACDuyVh6WJo4BguuBt8fVj6i06/view?usp=sharing",
-          },
-        ],
-      },
-    ],
-  },
-  {
-    organisation: "Jankalyan Multipurpose Education Society",
-    logo: images,
-    positions: [
-      {
-        title: "Business Development Intern",
-        duration: "Jun 2023",
-        content: [
-          {
-            text: "Initiated and managed strategic fundraising campaigns, successfully raising significant funds to aid education and welfare programs for underprivileged communities.",
-          },
-          {
-            link: "https://drive.google.com/file/d/1Uz0Nfr0zofynz4mNw8Nq9OhB1eq__MTU/view?usp=sharing",
           },
         ],
       },
