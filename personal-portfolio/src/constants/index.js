@@ -150,12 +150,12 @@ export const navLinks = [
     title: "Experience",
   },
   {
-    id: "achievements",
-    title: "Certifications",
-  },
-  {
     id: "projects",
     title: "Projects",
+  },
+  {
+    id: "achievements",
+    title: "Certifications",
   },
   {
     id: "extraCurricular",
@@ -796,7 +796,7 @@ export const socialMedia = [
 export const aboutMe = {
   name: "Aryan Gwalani",
   githubUsername: 'AryanGwalani',
-  tagLine: "MS CS graduate @USC | Ex-Intern @Indian Institute of Technology Bombay | Machine learning and Data Science Enthusiast",
+  tagLine: "MS CS graduate @USC | Student Researcher @USC Leonard Davis School of Gerontology | Ex-Research Assistant @IIT Bombay | Machine Learning & Data Science Enthusiast",
   intro: "MS CS graduate from USC Viterbi School of Engineering. IEEE-published researcher and patent-pending engineer with hands-on experience in machine learning, computer vision, NLP, and full-stack development."
 }
 

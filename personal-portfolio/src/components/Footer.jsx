@@ -114,8 +114,10 @@ const Footer = () => (
       </div>
     </div>
 
-    <div className="text-center font-poppins font-normal text-dimWhite text-xs sm:text-sm mt-8">
-      <p>Designed and Developed by Aryan Gwalani</p>
+    <div className="text-center mt-8">
+      <p className="font-playfair italic text-[18px] text-[#D4B896] tracking-wide">
+        Designed &amp; Developed by Aryan Gwalani
+      </p>
     </div>
   </footer>
 );
