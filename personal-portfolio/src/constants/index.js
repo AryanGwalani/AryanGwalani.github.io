@@ -199,7 +199,7 @@ export const achievements = [
     icon: iccnt,
     event: "The Fifteenth International IEEE Conference on Computing, Communication and Networking Technologies",
     content2: "One of the Best Presentations",
-    content3: "Novelty Approach on Traffic Prediction",
+    content3: "Novel Approach on Traffic Prediction",
     article: "https://ieeexplore.ieee.org/document/10724090",
     project: "https://drive.google.com/file/d/1vGVh-tspPUBcW4EBLeagiioEhccoaQRM/view?usp=sharing",
   },
@@ -208,8 +208,8 @@ export const achievements = [
     icon: spit,
     event: "Sardar Patel Institute of Technology Certificate of Merit",
     position: "2nd Position",
-    content1: "Secured second position in SY B.Tech. Information Technology during academic year 2021-2022",
-    content2: "Second among 350 students",
+    content1: "Secured second position in SY B.Tech. Information Technology during academic year 2021-2022.",
+    content2: "Second among 350 students.",
     project: "https://drive.google.com/file/d/1S8gtYR5T-GwfH31KimFW-gLpejI2MGV8/view?usp=sharing",
   },
   {
@@ -489,7 +489,7 @@ export const projects = [
       {
         id: "icon-5",
         icon: IoHardwareChip,
-        name: "HardwareChip"
+        name: "RF Hardware"
       },
       {
         id: "icon-6",
@@ -614,7 +614,7 @@ export const projects = [
       {
         id: "icon-4",
         icon: FaNodeJs,
-        name: "NodeJS"
+        name: "Node.js"
       },
       {
         id: "icon-5",
