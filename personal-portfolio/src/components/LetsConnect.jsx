@@ -5,7 +5,7 @@ import { callToAction } from "../constants";
 const LetsConnect = () => {
   return (
     <div
-      className={`${styles.flexCenter} w-[140px] h-[140px] rounded-full bg-blue-gradient p-[2px] cursor-pointer`}
+      className={`${styles.flexCenter} w-[140px] h-[140px] rounded-full bg-[#3D2B1F] p-[2px] cursor-pointer hover:bg-[#5C4033] transition-colors duration-200`}
       onClick={() => window.open(callToAction)}
     >
       <div

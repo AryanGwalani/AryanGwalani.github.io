@@ -55,8 +55,8 @@ const App = () => {
               className={`bg-primary ${styles.flexCenter} ${styles.paddingX}`}
             >
               <div className={`${styles.boxWidth}`}>
-                <SkillsAndExperience />
                 <Education />
+                <SkillsAndExperience />
               </div>
             </div>
             <Achievements />

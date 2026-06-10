@@ -131,12 +131,12 @@ export const callToAction = "https://www.linkedin.com/in/aryan-gwalani-b14350218
 
 export const navLinks = [
   {
-    id: "skills",
-    title: "Skills & Experience",
-  },
-  {
     id: "education",
     title: "Education",
+  },
+  {
+    id: "skills",
+    title: "Skills & Experience",
   },
   {
     id: "achievements",
@@ -162,21 +162,22 @@ export const educationList = [
     id: "education-1",
     icon: usc,
     title: "University of Southern California",
-    degree: "Masters",
-    duration: "August 2024 - May 2026",
-    content1: "I am honing advanced technical skills while embracing diverse cultural and academic experiences.",
-    content2: "Major: Computer Science",
-    content3: "CGPA: 3.8 / 4.00",
+    subtitle: "Viterbi School of Engineering",
+    degree: "Master of Science in Computer Science",
+    duration: "Aug 2024 – May 2026  ·  Los Angeles, CA",
+    gpa: "GPA: 3.80 / 4.00",
+    coursework: "Web Technologies · Multimedia Systems Design · Natural Language Processing · Deep Learning · Database Systems",
   },
   {
     id: "education-2",
     icon: spit,
     title: "Sardar Patel Institute of Technology",
-    degree: "Bachelor of Technology",
-    duration: "August 2020 - June 2024",
-    content1: "I laid a strong foundation in programming and problem-solving, actively contributing to innovative projects and campus initiatives.",
-    content2: "Major: Information Technology",
-    content3: "CGPA: 9.22 / 10.00",
+    subtitle: "University of Mumbai",
+    degree: "Bachelor of Technology in Information Technology",
+    duration: "Dec 2020 – May 2024  ·  Mumbai, India",
+    gpa: "GPA: 9.22 / 10.00",
+    achievement: "🏆 Ranked 2nd in B.Tech",
+    coursework: "Operating Systems · Software Engineering · Distributed Computing · User Experience Design · Machine Learning",
   },
 ];
 
@@ -953,7 +954,7 @@ export const aboutMe = {
   name: "Aryan Gwalani",
   githubUsername: 'AryanGwalani',
   tagLine: "MS CS student @USC | Ex-Intern @Indian Institute of Technology Bombay | Machine learning and Data Science Enthusiast",
-  intro: "A visionary and driven individual who thrives on solving complex problems through innovative technology. "
+  intro: "MS CS graduate from USC Viterbi School of Engineering. IEEE-published researcher and patent-pending engineer with hands-on experience in machine learning, computer vision, NLP, and full-stack development."
 }
 
 // The maximum number of PRs to be displayed in the Open Source Contributions section.

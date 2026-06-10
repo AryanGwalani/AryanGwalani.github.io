@@ -25,8 +25,8 @@ const Hero = () => {
         className={`flex-1 ${styles.flexStart} flex-col xl:px-0 sm:px-16 px-6`}
       >
         {/* Hero text */}
-        <div className="flex flex-row justify-between items-center w-full text-slate-900">
-          <h1 className="flex-1 font-poppins font-semibold ss:text-[72px] text-[52px] text-slate-900 ss:leading-[80px] leading-[80px]">
+        <div className="flex flex-row justify-between items-center w-full text-[#3D2B1F]">
+          <h1 className="flex-1 font-poppins font-semibold ss:text-[72px] text-[52px] text-[#3D2B1F] ss:leading-[80px] leading-[80px]">
             Hi there!
             <br className="sm:block hidden" /> I am
           </h1>
@@ -36,7 +36,7 @@ const Hero = () => {
           </div>
         </div>
 
-        <h1 className="font-poppins font-semibold ss:text-[68px] text-[52px] text-slate-900 ss:leading-[80px] leading-[80px] w-full">
+        <h1 className="font-poppins font-semibold ss:text-[68px] text-[52px] text-[#3D2B1F] ss:leading-[80px] leading-[80px] w-full">
           <span className="text-gradient">{aboutMe.name}</span>
         </h1>
         <p className={`${styles.paragraph} max-w-[470px] mt-5`}>
@@ -47,7 +47,7 @@ const Hero = () => {
       <div
         className={`flex-1 flex ${styles.flexCenter} md:my-0 my-10 relative`}
       >
-        <div className="relative z-index-[5] h-[90%] w-[85%]">
+        <div className="relative z-index-[5] h-[90%] w-[85%]" style={{ filter: 'sepia(1) saturate(1.2) brightness(0.88) contrast(0.92)' }}>
           <Lottie {...defaultOptions} />
         </div>
         <div className="absolute z-[1] w-[50%] h-[50%] rounded-full bottom-40 white__gradient"></div>
