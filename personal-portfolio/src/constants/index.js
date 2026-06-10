@@ -44,7 +44,6 @@ import {
 
 import {
   AiFillGithub,
-  AiFillInstagram,
   AiFillLinkedin,
   AiFillHtml5,
   AiOutlineGitlab,
@@ -218,7 +217,7 @@ export const achievements = [
     icon: nptel,
     event: "Swayam NPTEL Leadership and Team Effectiveness",
     position: "Elite + Silver",
-    content1: "The course offered by IIT Roorkee, provides insights into leadership principles, team dynamics, and decision- making.It covers models of leadership, teamwork, crisis management, and building high - performance teams, applicable across industries.",
+    content1: "The course offered by IIT Roorkee provides insights into leadership principles, team dynamics, and decision-making. It covers models of leadership, teamwork, crisis management, and building high-performance teams, applicable across industries.",
     project: "https://drive.google.com/file/d/1fUMn0jjkDlpaFcl2_kJgpOhsmLiZDy_4/view?usp=sharing",
   },
   {
@@ -232,7 +231,7 @@ export const achievements = [
   {
     id: "a-6",
     icon: icon,
-    event: "Convolutional Neural Networks in Tensorflow",
+    event: "Convolutional Neural Networks in TensorFlow",
     content1: "The course provides an introduction to building and training CNNs for tasks like image recognition. It covers key concepts like convolution, pooling, transfer learning, and advanced architectures, with practical experience using TensorFlow, making it ideal for deep learning enthusiasts.",
     project: "https://drive.google.com/file/d/1llpvsk1FD4o6Ld9nlTmNrOgd2AA-xkfl/view?usp=sharing",
   },
@@ -337,27 +336,13 @@ export const experiences = [
         duration: "Jan 2023 – Jul 2023",
         location: "Mumbai, India",
         content: [
-          {
-            text: "Designed and implemented a lightweight model integrating Discrete Wavelet Transform (DWT) and Shearlet Transform, reducing trainable parameters to just 2,000 compared to millions in state-of-the-art models.",
-          },
-          {
-            text: "Introduced a groundbreaking pipeline for 3D brain MRI analysis, enabling slice-based and volumetric segmentation across multiple views (coronal, sagittal, transverse).",
-          },
-          {
-            text: "Tackled the segmentation of Grey Matter, White Matter, and Cerebrospinal Fluid by addressing class imbalances and designing specialized models for improved accuracy.",
-          },
-          {
-            text: "Built an interactive 3D visualizer and hosted a web platform for real-time brain segmentation, making advanced imaging accessible for medical professionals.",
-          },
-          {
-            text: "Engineered a hybrid loss function combining cross-entropy and Dice loss to improve spatial alignment, class balance, and training stability.",
-          },
-          {
-            text: "Benchmarked and optimized numerous architectures like U-Net, Attention U-Net, and V-Net using a wide range of wavelets and advanced geometric transformations.",
-          },
-          {
-            link: "https://drive.google.com/file/d/1bP9TWDACDuyVh6WJo4BguuBt8fVj6i06/view?usp=sharing",
-          },
+          { text: "Designed and implemented a lightweight model integrating Discrete Wavelet Transform (DWT) and Shearlet Transform, reducing trainable parameters to just 2,000 compared to millions in state-of-the-art models." },
+          { text: "Introduced a groundbreaking pipeline for 3D brain MRI analysis, enabling slice-based and volumetric segmentation across multiple views (coronal, sagittal, transverse)." },
+          { text: "Tackled the segmentation of Grey Matter, White Matter, and Cerebrospinal Fluid by addressing class imbalances and designing specialized models for improved accuracy." },
+          { text: "Built an interactive 3D visualizer and hosted a web platform for real-time brain segmentation, making advanced imaging accessible for medical professionals." },
+          { text: "Engineered a hybrid loss function combining cross-entropy and Dice loss to improve spatial alignment, class balance, and training stability." },
+          { text: "Benchmarked and optimized numerous architectures like U-Net, Attention U-Net, and V-Net using a wide range of wavelets and advanced geometric transformations." },
+          { link: "https://drive.google.com/file/d/1bP9TWDACDuyVh6WJo4BguuBt8fVj6i06/view?usp=sharing" },
         ],
       },
     ],
@@ -371,15 +356,9 @@ export const experiences = [
         duration: "Aug 2022 – Dec 2022",
         location: "Gurgaon, India",
         content: [
-          {
-            text: "Designed and implemented a natural language processing (NLP)-based chatbot, seamlessly integrating it into the company's website to enhance user interaction and streamline communication.",
-          },
-          {
-            text: "Leveraged advanced machine learning algorithms to restructure recommendation systems, achieving a 20% increase in customer satisfaction and reducing response time by 15%.",
-          },
-          {
-            text: "Worked closely with a cross-functional team to develop and deploy machine learning models, showcasing both theoretical knowledge and practical problem-solving abilities.",
-          },
+          { text: "Designed and implemented a natural language processing (NLP)-based chatbot, seamlessly integrating it into the company's website to enhance user interaction and streamline communication." },
+          { text: "Leveraged advanced machine learning algorithms to restructure recommendation systems, achieving a 20% increase in customer satisfaction and reducing response time by 15%." },
+          { text: "Worked closely with a cross-functional team to develop and deploy machine learning models, showcasing both theoretical knowledge and practical problem-solving abilities." },
         ],
       },
     ],
@@ -394,7 +373,7 @@ export const projects = [
     github: "https://github.com/AryanGwalani/Yogify",
     image: yogify,
     content:
-      "Developed an AI-powered yoga posture detection app integrating real-time body landmark detection and pose accuracy analysis, featuring auto- tracking to confirm poses, calculate accuracy, set timers, and incorporate speech recognition, enhancing user interaction and experience.",
+      "Developed an AI-powered yoga posture detection app integrating real-time body landmark detection and pose accuracy analysis, featuring auto-tracking to confirm poses, calculate accuracy, set timers, and incorporate speech recognition, enhancing user interaction and experience.",
     stack: [
       {
         id: "icon-1",
@@ -450,7 +429,7 @@ export const projects = [
       {
         id: "icon-3",
         icon: SiJavascript,
-        name: "Javascript"
+        name: "JavaScript"
       },
       {
         id: "icon-4",
@@ -460,7 +439,7 @@ export const projects = [
       {
         id: "icon-4",
         icon: SiTensorflow,
-        name: "Tensorflow"
+        name: "TensorFlow"
       },
     ],
   },
@@ -470,7 +449,7 @@ export const projects = [
     link: "https://drive.google.com/file/d/1F2FPzlZjEXN_ykNxEno5DR76bRGRKkQb/view?usp=sharing",
     image: cctv,
     content:
-      "Innovated an advanced, cloud-based CCTV analytics solution incorporating distributed networks for real-time anomaly detection, classification, and multi- camera tracking, elevating public safety by reducing response times and augmenting emergency response capabilities.",
+      "Innovated an advanced, cloud-based CCTV analytics solution incorporating distributed networks for real-time anomaly detection, classification, and multi-camera tracking, elevating public safety by reducing response times and augmenting emergency response capabilities.",
     stack: [
       {
         id: "icon-8",
@@ -480,7 +459,7 @@ export const projects = [
       {
         id: "icon-3",
         icon: SiJavascript,
-        name: "Javascript"
+        name: "JavaScript"
       },
       {
         id: "icon-4",
@@ -500,12 +479,12 @@ export const projects = [
     link: "https://ieeexplore.ieee.org/document/10578485",
     image: antenna,
     content:
-      "Designed and simulated innovative microstrip antenna arrays for 5G applications, securing superior gain (12.36 dBi) and return loss(-19.2 dB) through strategic optimization of H- slots and array configurations, resulting in increased directivity and elevated communication efficiency.",
+      "Designed and simulated innovative microstrip antenna arrays for 5G applications, securing superior gain (12.36 dBi) and return loss (-19.2 dB) through strategic optimization of H-slots and array configurations, resulting in increased directivity and elevated communication efficiency.",
     stack: [
       {
         id: "icon-1",
         icon: SiAutodesk,
-        name: "React"
+        name: "Autodesk HFSS"
       },
       {
         id: "icon-5",
@@ -515,12 +494,12 @@ export const projects = [
       {
         id: "icon-6",
         icon: SiJavascript,
-        name: "Javascript"
+        name: "JavaScript"
       },
       {
         id: "icon-7",
         icon: SiScipy,
-        name: "Scipy"
+        name: "SciPy"
       },
       {
         id: "icon-8",
@@ -535,7 +514,7 @@ export const projects = [
     github: "https://github.com/AryanGwalani/InsightMath",
     image: maths,
     content:
-      "An inclusive maths learning platform designed specifically for visually impaired students.It leverages AI- driven audio instructions, tactile feedback, and interactive exercises to provide an accessible and personalized learning experience.The platform ensures that students can engage with mathsematical concepts effectively, fostering confidence and independence.",
+      "An inclusive math learning platform designed specifically for visually impaired students. It leverages AI-driven audio instructions, tactile feedback, and interactive exercises to provide an accessible and personalized learning experience. The platform ensures that students can engage with mathematical concepts effectively, fostering confidence and independence.",
     stack: [
       {
         id: "icon-1",
@@ -600,7 +579,7 @@ export const projects = [
       {
         id: "icon-4",
         icon: SiPhp,
-        name: "Php"
+        name: "PHP"
       },
       {
         id: "icon-5",
@@ -811,18 +790,13 @@ export const socialMedia = [
     icon: SiLeetcode,
     link: "https://leetcode.com/u/arygwala/",
   },
-  {
-    id: "social-media-5",
-    icon: AiFillInstagram,
-    link: "https://www.instagram.com/aryangwalani6985/?hl=en",
-  },
 ];
 
 // Your professional summary
 export const aboutMe = {
   name: "Aryan Gwalani",
   githubUsername: 'AryanGwalani',
-  tagLine: "MS CS student @USC | Ex-Intern @Indian Institute of Technology Bombay | Machine learning and Data Science Enthusiast",
+  tagLine: "MS CS graduate @USC | Ex-Intern @Indian Institute of Technology Bombay | Machine learning and Data Science Enthusiast",
   intro: "MS CS graduate from USC Viterbi School of Engineering. IEEE-published researcher and patent-pending engineer with hands-on experience in machine learning, computer vision, NLP, and full-stack development."
 }
 

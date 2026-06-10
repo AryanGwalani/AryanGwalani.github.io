@@ -108,7 +108,7 @@ const Footer = () => (
           <img
             src={profilePic}
             alt="Aryan Gwalani"
-            className="w-[150px] h-[150px] md:w-[180px] md:h-[200px] border-2 border-blue-300 rounded-full ml-6 md:ml-20"
+            className="w-[150px] h-[150px] md:w-[180px] md:h-[200px] border-2 border-[#D4B896] rounded-full ml-6 md:ml-20"
           />
         </div>
       </div>
