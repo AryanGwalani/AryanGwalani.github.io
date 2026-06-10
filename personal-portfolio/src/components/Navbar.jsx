@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { close, aryan, menu } from "../assets";
+import { close, menu } from "../assets";
 import { navLinks } from "../constants";
 import { scrollToSection } from "../lib/helperFunctions";
 
@@ -8,13 +8,11 @@ const Navbar = () => {
 
   return (
     <nav className="w-full  flex justify-between items-center navbar">
-      {/* Logo */}
-      <a href="#home">
-        <img
-          src={aryan}
-          alt="Parth Mittal"
-          className="w-[120px] h-[80px]"
-        />
+      {/* Name */}
+      <a href="#home" className="flex items-center py-4">
+        <span className="font-playfair italic text-[24px] text-white">
+          Aryan Gwalani
+        </span>
       </a>
 
       {/* List of links */}
@@ -26,8 +24,9 @@ const Navbar = () => {
             font-normal
             cursor-pointer
             text-[16px]
-            ${index === navLinks.length - 1 ? "mr-0" : "mr-10"}
-            text-slate-700 hover:text-blue-600`}
+            ${index === navLinks.length - 1 ? "mr-0" : "mr-6"}
+            text-slate-200 px-3 py-1 rounded-md
+            hover:bg-[#FAF7F2] hover:text-[#3D2B1F] transition-colors duration-200`}
             onClick={() => scrollToSection(nav.id)}
           >
             {nav.title}
@@ -48,9 +47,9 @@ const Navbar = () => {
         />
 
         <div
-          className={`${toggle ? "flex" : "hidden"} p-6 bg-black-gradient
+          className={`${toggle ? "flex" : "hidden"} p-6 bg-[#3D2B1F]
         absolute top-20 right-0 mx-4 my-2
-        min-w-[140px] rounded-xl sidebar`}
+        min-w-[140px] rounded-xl sidebar shadow-lg`}
         >
           <ul className="list-none flex flex-col justify-end items-center flex-1">
             {navLinks.map((nav, index) => (
@@ -61,7 +60,7 @@ const Navbar = () => {
                 cursor-pointer
                 text-[16px]
                 ${index === navLinks.length - 1 ? "mb-0" : "mb-4"}
-                text-slate-800`}
+                text-slate-200`}
               >
                 <a href={`#${nav.id}`}>{nav.title}</a>
               </li>

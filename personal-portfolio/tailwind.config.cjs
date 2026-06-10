@@ -5,13 +5,14 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        primary: "#F5F7FA",
+        primary: "#FAF7F2",
         secondary: "#2B6CB0",
         dimWhite: "rgba(255, 255, 255, 0.7)",
         dimBlue: "rgba(43, 108, 176, 0.1)",
       },
       fontFamily: {
         poppins: ["Poppins", "sans-serif"],
+        playfair: ["'Playfair Display'", "serif"],
       },
     },
     screens: {

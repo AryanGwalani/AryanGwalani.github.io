@@ -6,7 +6,7 @@ import { resumeLink, repoLink } from "../constants";
 import { AiFillGithub } from "react-icons/ai";
 
 const Footer = () => (
-  <footer id="contactMe" className="bg-slate-800 sm:px-16 px-6 py-10">
+  <footer id="contactMe" className="bg-[#3D2B1F] sm:px-16 px-6 py-10">
     <div className="flex flex-col md:flex-row items-start md:items-center justify-between xl:max-w-[1280px] w-full mx-auto gap-8">
       {/* Left Section */}
       <div className="flex-1">
@@ -33,7 +33,7 @@ const Footer = () => (
           {/* Resume Button */}
           <a href={resumeLink} target="_blank">
             <Button
-              styles="flex items-center justify-center px-6 py-3 bg-blue-600 text-white font-bold rounded hover:bg-blue-500 transition duration-300"
+              styles="flex items-center justify-center px-6 py-3 bg-[#FAF7F2] text-[#3D2B1F] font-bold rounded hover:bg-[#EDE8E0] transition duration-300"
               text="Resume"
             />
           </a>
@@ -41,7 +41,7 @@ const Footer = () => (
           {/* Github Button */}
           <a href={repoLink} target="_blank">
             <Button
-              styles="flex items-center justify-center px-6 py-3 bg-blue-600 text-white font-bold rounded hover:bg-blue-500 transition duration-300"
+              styles="flex items-center justify-center px-6 py-3 bg-[#FAF7F2] text-[#3D2B1F] font-bold rounded hover:bg-[#EDE8E0] transition duration-300"
               text="Github"
               icon={AiFillGithub}
             />
