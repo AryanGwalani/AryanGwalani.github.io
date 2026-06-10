@@ -27,7 +27,7 @@ const Navbar = () => {
             cursor-pointer
             text-[16px]
             ${index === navLinks.length - 1 ? "mr-0" : "mr-10"}
-            text-white hover:text-teal-200`}
+            text-slate-700 hover:text-blue-600`}
             onClick={() => scrollToSection(nav.id)}
           >
             {nav.title}
@@ -61,7 +61,7 @@ const Navbar = () => {
                 cursor-pointer
                 text-[16px]
                 ${index === navLinks.length - 1 ? "mb-0" : "mb-4"}
-                text-white`}
+                text-slate-800`}
               >
                 <a href={`#${nav.id}`}>{nav.title}</a>
               </li>

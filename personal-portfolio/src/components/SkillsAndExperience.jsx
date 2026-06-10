@@ -6,10 +6,10 @@ import { motion } from "framer-motion";
 export const SkillIcon = ({ icon, name }) => {
   return (
     <div className="flex flex-col">
-      <span className="text-white text-[30px] hover:text-teal-200">
+      <span className="text-slate-700 text-[30px] hover:text-blue-600">
         {React.createElement(icon)}
       </span>
-      <p className="font-poppins text-dimWhite text-[12px] mt-2">{name}</p>
+      <p className="font-poppins text-slate-500 text-[12px] mt-2">{name}</p>
     </div>
   );
 };
@@ -39,14 +39,14 @@ const SkillCard = (props) => {
 const Content = ({ text, link }) => {
   return (
     <div>
-      <p className="font-poppins font-normal text-[14px] text-dimWhite mt-4">
+      <p className="font-poppins font-normal text-[14px] text-slate-600 mt-4">
         {text}
         {link && (
           <a
             href={link}
             target="_blank"
             rel="noopener noreferrer"
-            className="ml-2 text-teal-200 underline hover:text-teal-300"
+            className="ml-2 text-blue-600 underline hover:text-blue-700"
           >
             (View Document)
           </a>
@@ -80,8 +80,8 @@ const ExperienceCard = (props) => {
             className={`${index === props.positions.length - 1 ? "mb-0" : "mb-4"
               } ml-4`}
           >
-            <div className="absolute w-3 h-3 bg-gray-200 rounded-full mt-1.5 -left-1.5 border border-white dark:border-gray-900 dark:bg-gray-700"></div>
-            <h3 className="text-lg font-semibold text-blue-300 dark:text-white">
+            <div className="absolute w-3 h-3 bg-blue-200 rounded-full mt-1.5 -left-1.5 border border-blue-300"></div>
+            <h3 className="text-lg font-semibold text-blue-700">
               {position.title}
             </h3>
             <time className="mb-1 text-sm font-normal leading-none text-gray-400 dark:text-gray-500">
@@ -101,7 +101,7 @@ const ExperienceCard = (props) => {
 const SkillsAndExperience = () => {
   return (
     <section id="skills" className="mb-12">
-      <h1 className="flex-1 font-poppins font-semibold ss:text-[55px] text-[45px] text-white ss:leading-[80px] leading-[80px]">
+      <h1 className="flex-1 font-poppins font-semibold ss:text-[55px] text-[45px] text-slate-900 ss:leading-[80px] leading-[80px]">
         Skills & Experience
       </h1>
       <div

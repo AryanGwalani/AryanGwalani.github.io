@@ -7,11 +7,11 @@
 :root {
   --black-gradient: linear-gradient(144.39deg,
       #ffffff -278.56%,
-      #6d6d6d -78.47%,
-      #11101d 91.61%);
-  --card-shadow: 0px 20px 100px -10px rgba(66, 71, 91, 0.1);
-  --scrollbar-primary: #00040f;
-  --scrollbar-secondary: lightblue;
+      #f0f4f8 -78.47%,
+      #edf2f7 91.61%);
+  --card-shadow: 0px 4px 24px -4px rgba(30, 58, 95, 0.1);
+  --scrollbar-primary: #E2E8F0;
+  --scrollbar-secondary: #94A3B8;
 }
 
 * {
@@ -41,13 +41,7 @@
 }
 
 .text-gradient {
-  background: radial-gradient(64.18% 64.18% at 71.16% 35.69%,
-      #def9fa 0.89%,
-      #bef3f5 17.23%,
-      #9dedf0 42.04%,
-      #7de7eb 55.12%,
-      #5ce1e6 71.54%,
-      #33bbcf 100%);
+  background: linear-gradient(90deg, #1A365D 0%, #2B6CB0 50%, #2C7A7B 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -56,40 +50,40 @@
 
 .bg-blue-gradient {
   background: linear-gradient(157.81deg,
-      #def9fa -43.27%,
-      #bef3f5 -21.24%,
-      #9dedf0 12.19%,
-      #7de7eb 29.82%,
-      #5ce1e6 51.94%,
-      #33bbcf 90.29%);
+      #1A365D -43.27%,
+      #2A4A7F -21.24%,
+      #2B6CB0 12.19%,
+      #3182CE 29.82%,
+      #4299E1 51.94%,
+      #63B3ED 90.29%);
 }
 
 .bg-black-gradient {
   background: linear-gradient(144.39deg,
       #ffffff -278.56%,
-      #6d6d6d -78.47%,
-      #11101d 91.61%);
+      #f0f4f8 -78.47%,
+      #edf2f7 91.61%);
 }
 
 .bg-black-gradient-2 {
   background: linear-gradient(-168.39deg,
       #ffffff -278.56%,
-      #6d6d6d -78.47%,
-      #11101d 91.61%);
+      #f0f4f8 -78.47%,
+      #edf2f7 91.61%);
 }
 
 .bg-gray-gradient {
   background: linear-gradient(153.47deg,
       rgba(255, 255, 255, 0) -341.94%,
-      #14101d 95.11%);
+      #EEF2F7 95.11%);
 }
 
 .bg-discount-gradient {
-  background: linear-gradient(125.17deg, #272727 0%, #11101d 100%);
+  background: linear-gradient(125.17deg, #EEF2F7 0%, #E2E8F0 100%);
 }
 
 .box-shadow {
-  box-shadow: 0px 20px 100px -10px rgba(66, 71, 91, 0.1);
+  box-shadow: 0px 4px 24px -4px rgba(30, 58, 95, 0.1);
 }
 
 .sidebar {
@@ -122,20 +116,16 @@
 }
 
 .feature-card {
-  background: var(--black-gradient);
-  /* Set the gradient as default */
-  box-shadow: var(--card-shadow);
-  /* Include the shadow as default */
-  transition: background 0.3s ease, box-shadow 0.3s ease;
-  /* Smooth transitions for any changes */
+  background: #FFFFFF;
+  box-shadow: 0px 4px 24px -4px rgba(30, 58, 95, 0.1);
+  border: 1px solid #E2E8F0;
+  transition: background 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
 .feature-card:hover {
-  /* Optional: Add additional hover effects if desired, such as scaling or changing shadow */
   transform: scale(1.02);
-  /* Slight zoom effect on hover */
-  box-shadow: 0px 25px 120px -15px rgba(66, 71, 91, 0.2);
-  /* Enhanced shadow on hover */
+  box-shadow: 0px 8px 32px -8px rgba(30, 58, 95, 0.2);
+  border-color: #BEE3F8;
 }
 
 .feedback-container .feedback-card:last-child {
@@ -144,28 +134,29 @@
 
 .feedback-card {
   background: transparent;
-  border: 1px solid white;
+  border: 1px solid #CBD5E0;
   border-radius: 8px;
   padding: 12px;
-  transition: border-color 0.3s ease;
+  transition: border-color 0.3s ease, background 0.3s ease;
 }
 
 .feedback-card:hover {
-  background: var(--black-gradient);
+  background: #FFFFFF;
+  border-color: #90CDF4;
 }
 
 .blue__gradient {
-  background: linear-gradient(180deg, rgba(188, 165, 255, 0) 0%, #214d76 100%);
+  background: linear-gradient(180deg, rgba(43, 108, 176, 0) 0%, rgba(43, 108, 176, 0.12) 100%);
   filter: blur(123px);
 }
 
 .pink__gradient {
-  background: linear-gradient(90deg, #f4c4f3 0%, #fc67fa 100%);
+  background: linear-gradient(90deg, #E9D8FD 0%, #EBD3F8 100%);
   filter: blur(900px);
 }
 
 .white__gradient {
-  background: rgba(255, 255, 255, 0.6);
+  background: rgba(245, 247, 250, 0.9);
   filter: blur(750px);
 }
 
@@ -178,7 +169,7 @@
 .tooltip .tooltiptext {
   visibility: hidden;
   width: 100px;
-  background-color: rgb(10, 10, 10);
+  background-color: #1E3A5F;
   color: #fff;
   font-size: 14px;
   text-align: center;
@@ -199,7 +190,7 @@
   margin-left: -5px;
   border-width: 5px;
   border-style: solid;
-  border-color: transparent transparent black transparent;
+  border-color: transparent transparent #1E3A5F transparent;
 }
 
 .tooltip:hover .tooltiptext {
@@ -211,11 +202,8 @@
   text-overflow: ellipsis;
   display: -webkit-box;
   line-height: 32px;
-  /* fallback */
   max-height: 64px;
-  /* fallback */
   -webkit-line-clamp: 2;
-  /* number of lines to show */
   -webkit-box-orient: vertical;
 }
 
@@ -224,12 +212,10 @@
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
-  /* Align text to the left */
-  color: white;
+  color: #1A202C;
   font-family: 'Poppins', sans-serif;
   margin-right: 10rem;
   margin-left: 5rem;
-  /* Add spacing between text and profile picture */
 }
 
 .no-scrollbar {

@@ -25,8 +25,8 @@ const Hero = () => {
         className={`flex-1 ${styles.flexStart} flex-col xl:px-0 sm:px-16 px-6`}
       >
         {/* Hero text */}
-        <div className="flex flex-row justify-between items-center w-full text-white">
-          <h1 className="flex-1 font-poppins font-semibold ss:text-[72px] text-[52px] text-white ss:leading-[80px] leading-[80px]">
+        <div className="flex flex-row justify-between items-center w-full text-slate-900">
+          <h1 className="flex-1 font-poppins font-semibold ss:text-[72px] text-[52px] text-slate-900 ss:leading-[80px] leading-[80px]">
             Hi there!
             <br className="sm:block hidden" /> I am
           </h1>
@@ -36,7 +36,7 @@ const Hero = () => {
           </div>
         </div>
 
-        <h1 className="font-poppins font-semibold ss:text-[68px] text-[52px] text-white ss:leading-[80px] leading-[80px] w-full">
+        <h1 className="font-poppins font-semibold ss:text-[68px] text-[52px] text-slate-900 ss:leading-[80px] leading-[80px] w-full">
           <span className="text-gradient">{aboutMe.name}</span>
         </h1>
         <p className={`${styles.paragraph} max-w-[470px] mt-5`}>

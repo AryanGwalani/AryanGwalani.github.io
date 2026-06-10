@@ -21,10 +21,10 @@ const Project = (props) => {
         />
 
         <div className="mt-4 sm:mx-4 sm:mt-0">
-          <h1 className="text-xl font-semibold font-poppins text-gray-700 capitalize md:text-2xl group-hover:text-white text-gradient">
+          <h1 className="text-xl font-semibold font-poppins capitalize md:text-2xl text-gradient">
             {props.title}
           </h1>
-          <p className="font-poppins font-normal text-dimWhite mt-3">
+          <p className="font-poppins font-normal text-slate-500 mt-3">
             Tech Stack
           </p>
           <div className="mt-2 text-gray-500 capitalize dark:text-gray-300 group-hover:text-gray-300">
@@ -33,7 +33,7 @@ const Project = (props) => {
                 <div
                   key={tech.id}
                   index={index}
-                  className="text-dimWhite mr-5 text-[20px] hover:text-teal-200 tooltip"
+                  className="text-slate-500 mr-5 text-[20px] hover:text-blue-600 tooltip"
                 >
                   {React.createElement(tech.icon)}
                   <span className="tooltiptext">{tech.name}</span>
@@ -53,7 +53,7 @@ const Project = (props) => {
           <a href={props.github} target="_blank">
             <AiFillGithub
               size="2rem"
-              className="text-white mr-1 hover:text-teal-200"
+              className="text-slate-700 mr-1 hover:text-blue-600"
             />
           </a>
         ) : (
@@ -63,7 +63,7 @@ const Project = (props) => {
           <a href={props.link} target="_blank">
             <BsLink45Deg
               size="2rem"
-              className="text-white hover:text-teal-200"
+              className="text-slate-700 hover:text-blue-600"
             ></BsLink45Deg>
           </a>
         ) : (
@@ -77,7 +77,7 @@ const Project = (props) => {
 const Projects = () => {
   return (
     <section id="projects">
-      <h1 className="flex-1 font-poppins font-semibold ss:text-[55px] text-[45px] text-white ss:leading-[80px] leading-[80px]">
+      <h1 className="flex-1 font-poppins font-semibold ss:text-[55px] text-[45px] text-slate-900 ss:leading-[80px] leading-[80px]">
         Projects
       </h1>
 

@@ -7,13 +7,13 @@ import { motion } from "framer-motion";
 const Content = ({ text, link }) => {
   return (
     <div>
-      <p className="font-poppins font-normal text-[14px] text-dimWhite my-4 leading-[32px]">
+      <p className="font-poppins font-normal text-[14px] text-slate-600 my-4 leading-[32px]">
         ● {text}{" "}
         {link ? (
           <a href={link} target="_blank">
             <BsLink45Deg
               size="1rem"
-              className="inline hover:text-teal-200"
+              className="inline hover:text-blue-600"
             ></BsLink45Deg>
           </a>
         ) : (
@@ -41,10 +41,10 @@ const ExtraCurricularCard = (props) => {
           <h4 className="font-poppins font-semibold text-[20px] text-gradient leading-[32px]">
             {props.organisation}
           </h4>
-          <p className="font-poppins font-normal text-[16px] text-white my-1 leading-[24px]">
+          <p className="font-poppins font-normal text-[16px] text-slate-800 my-1 leading-[24px]">
             {props.title}
           </p>
-          <p className="font-poppins italic font-normal text-[14px] text-dimWhite my-1">
+          <p className="font-poppins italic font-normal text-[14px] text-slate-400 my-1">
             {props.duration}
           </p>
         </div>
@@ -62,7 +62,7 @@ const ExtraCurricularCard = (props) => {
 const ExtraCurricular = () => {
   return (
     <section id="extraCurricular">
-      <h1 className="flex-1 font-poppins font-semibold ss:text-[55px] text-[45px] text-white ss:leading-[80px] leading-[80px]">
+      <h1 className="flex-1 font-poppins font-semibold ss:text-[55px] text-[45px] text-slate-900 ss:leading-[80px] leading-[80px]">
         Extra Curricular
       </h1>
 

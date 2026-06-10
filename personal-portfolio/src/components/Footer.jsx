@@ -2,12 +2,11 @@ import React from "react";
 import Button from "./Button";
 import { socialMedia, aboutMe } from "../constants";
 import { profilePic } from "../assets";
-import { layout } from "../style";
 import { resumeLink, repoLink } from "../constants";
 import { AiFillGithub } from "react-icons/ai";
 
 const Footer = () => (
-  <footer id="contactMe" className="bg-gray-900 sm:px-16 px-6 py-10">
+  <footer id="contactMe" className="bg-slate-800 sm:px-16 px-6 py-10">
     <div className="flex flex-col md:flex-row items-start md:items-center justify-between xl:max-w-[1280px] w-full mx-auto gap-8">
       {/* Left Section */}
       <div className="flex-1">
@@ -24,7 +23,7 @@ const Footer = () => (
               target="_blank"
               key={social.id}
               index={index}
-              className="text-white mr-5 text-[25px] hover:text-teal-200"
+              className="text-white mr-5 text-[25px] hover:text-blue-400"
             >
               {React.createElement(social.icon)}
             </a>
@@ -34,7 +33,7 @@ const Footer = () => (
           {/* Resume Button */}
           <a href={resumeLink} target="_blank">
             <Button
-              styles="flex items-center justify-center px-6 py-3 bg-teal-500 text-black font-bold rounded hover:bg-teal-400 transition duration-300"
+              styles="flex items-center justify-center px-6 py-3 bg-blue-600 text-white font-bold rounded hover:bg-blue-500 transition duration-300"
               text="Resume"
             />
           </a>
@@ -42,7 +41,7 @@ const Footer = () => (
           {/* Github Button */}
           <a href={repoLink} target="_blank">
             <Button
-              styles="flex items-center justify-center px-6 py-3 bg-teal-500 text-black font-bold rounded hover:bg-teal-400 transition duration-300"
+              styles="flex items-center justify-center px-6 py-3 bg-blue-600 text-white font-bold rounded hover:bg-blue-500 transition duration-300"
               text="Github"
               icon={AiFillGithub}
             />
@@ -60,7 +59,7 @@ const Footer = () => (
             <p className="text-md">
               <a
                 href="tel:+12132457457"
-                className="hover:text-teal-200"
+                className="hover:text-blue-400"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -70,7 +69,7 @@ const Footer = () => (
             <p className="text-md">
               <a
                 href="tel:+919930788697"
-                className="hover:text-teal-200"
+                className="hover:text-blue-400"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -84,7 +83,7 @@ const Footer = () => (
             <p className="text-md">
               <a
                 href="https://mail.google.com/mail/?view=cm&fs=1&to=aryangwalani@gmail.com&su=Hello%20Aryan&body=Hi%20Aryan,%0D%0A%0D%0AI%20hope%20this%20message%20finds%20you%20well.%0D%0A%0D%0A[Your%20message%20goes%20here...]"
-                className="hover:text-teal-200"
+                className="hover:text-blue-400"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -94,7 +93,7 @@ const Footer = () => (
             <p className="text-md">
               <a
                 href="https://mail.google.com/mail/?view=cm&fs=1&to=agwalani@usc.edu&su=College%20Inquiry&body=Hi%20Aryan,%0D%0A%0D%0AI%20am%20reaching%20out%20regarding%20[topic].%0D%0A%0D%0A[Your%20message%20goes%20here...]"
-                className="hover:text-teal-200"
+                className="hover:text-blue-400"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -109,7 +108,7 @@ const Footer = () => (
           <img
             src={profilePic}
             alt="Aryan Gwalani"
-            className="w-[150px] h-[150px] md:w-[180px] md:h-[200px] border-2 border-teal-200 rounded-full ml-6 md:ml-20"
+            className="w-[150px] h-[150px] md:w-[180px] md:h-[200px] border-2 border-blue-300 rounded-full ml-6 md:ml-20"
           />
         </div>
       </div>

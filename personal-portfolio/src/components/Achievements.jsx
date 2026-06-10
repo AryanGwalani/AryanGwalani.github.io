@@ -9,12 +9,12 @@ const Achievements = () => {
 
   return (
     <section
-      className="bg-primary overflow-hidden text-white mt-5 md:mt-10 relative"
+      className="bg-primary overflow-hidden text-slate-900 mt-5 md:mt-10 relative"
       id="achievements"
     >
       <div className={`bg-primary ${styles.flexCenter} ${styles.paddingX}`}>
         <div className={`${styles.boxWidth}`}>
-          <h1 className="flex-1 font-poppins font-semibold ss:text-[55px] text-[45px] text-white ss:leading-[80px] leading-[80px]">
+          <h1 className="flex-1 font-poppins font-semibold ss:text-[55px] text-[45px] text-slate-900 ss:leading-[80px] leading-[80px]">
             Certifications
           </h1>
         </div>
@@ -47,32 +47,32 @@ const AchievementCard = (props) => {
         className="w-[45px] h-[45px] rounded-full mt-1 mb-1"
       />
       <div className="flex flex-col justify-end mt-4 mb-1">
-        <p className="font-poppins font-normal text-xl text-white leading-[24px] mb-2">
+        <p className="font-poppins font-normal text-xl text-slate-800 leading-[24px] mb-2">
           {props.event}
         </p>
         <p className="font-poppins italic font-normal text-lg text-gradient mb-3">
           {props.position}
         </p>
         {props.content1 && (
-          <p className="font-poppins font-normal text-dimWhite text-sm mb-1">
+          <p className="font-poppins font-normal text-slate-500 text-sm mb-1">
             🚀 {props.content1}
           </p>
         )}
         {props.content2 && (
-          <p className="font-poppins font-normal text-dimWhite text-sm mb-1">
+          <p className="font-poppins font-normal text-slate-500 text-sm mb-1">
             ⚡ {props.content2}
           </p>
         )}
         {props.content3 && (
-          <p className="font-poppins font-normal text-dimWhite text-sm mb-4">
+          <p className="font-poppins font-normal text-slate-500 text-sm mb-4">
             🔥 {props.content3}
           </p>
         )}
       </div>
-      <div className="flex flex-row mb-2 font-poppins font-normal text-dimWhite">
+      <div className="flex flex-row mb-2 font-poppins font-normal text-slate-500">
         {props.article && (
           <a
-            className="inline-flex items-center mr-2 hover:text-teal-200"
+            className="inline-flex items-center mr-2 hover:text-blue-600"
             href={props.article}
             target="_blank"
             rel="noopener noreferrer"
@@ -82,7 +82,7 @@ const AchievementCard = (props) => {
         )}
         {props.project && (
           <a
-            className="inline-flex items-center hover:text-teal-200"
+            className="inline-flex items-center hover:text-blue-600"
             href={props.project}
             target="_blank"
             rel="noopener noreferrer"
