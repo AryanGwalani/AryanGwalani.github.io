@@ -89,6 +89,11 @@ const ExperienceCard = ({ organisation, logo, positions }, index) => (
             <span className="font-poppins text-[11px] font-semibold text-[#7A5C3E] bg-[#FEF3E7] border border-[#D4B896] px-3 py-0.5 rounded-full">
               {position.duration}
             </span>
+            {position.location && (
+              <span className="font-poppins text-[11px] text-slate-400">
+                {position.location}
+              </span>
+            )}
           </div>
           <ul className="space-y-2">
             {position.content.map((info, j) =>

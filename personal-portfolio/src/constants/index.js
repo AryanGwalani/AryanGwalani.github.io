@@ -310,12 +310,32 @@ export const skills = [
 // Add your current/past professional work experience here
 export const experiences = [
   {
+    organisation: "USC Leonard Davis School of Gerontology",
+    logo: usc,
+    positions: [
+      {
+        title: "Student Researcher",
+        duration: "Aug 2025 – Present",
+        location: "Los Angeles, CA",
+        content: [
+          { text: "Customize frontend components with HTML5, CSS3, and JavaScript to improve layout consistency and cross-browser compatibility across the center's digital platforms." },
+          { text: "Apply Section 508 / WCAG-compliant UI enforcing semantic HTML and accessible CSS for uniform keyboard and screen-reader support." },
+          { text: "Build interactive BI-style analytics dashboards to support data-driven decisions and reduce reporting turnaround time by 25%." },
+          { text: "Manage end-to-end production of a quarterly newsletter via Mailchimp, curating content across project updates, product launches, and webinar announcements for a wide collaborative research network." },
+          { text: "Drive multi-platform social media presence across Instagram, LinkedIn, Facebook, and YouTube to promote center initiatives, coordinating weekly posts and enforcing PM/PI content approval workflow." },
+          { text: "Design and deploy evaluation surveys for meetings, webinars, and product releases; synthesize findings into structured reports for the Program Manager and Principal Investigator." },
+        ],
+      },
+    ],
+  },
+  {
     organisation: "Indian Institute of Technology Bombay, India",
     logo: iitbom,
     positions: [
       {
-        title: "Research Intern",
-        duration: "Jan 2023 - Jul 2023",
+        title: "Research Assistant",
+        duration: "Jan 2023 – Jul 2023",
+        location: "Mumbai, India",
         content: [
           {
             text: "Designed and implemented a lightweight model integrating Discrete Wavelet Transform (DWT) and Shearlet Transform, reducing trainable parameters to just 2,000 compared to millions in state-of-the-art models.",
@@ -348,7 +368,8 @@ export const experiences = [
     positions: [
       {
         title: "Machine Learning Intern",
-        duration: "Sept 2023 - Feb 2024",
+        duration: "Aug 2022 – Dec 2022",
+        location: "Gurgaon, India",
         content: [
           {
             text: "Designed and implemented a natural language processing (NLP)-based chatbot, seamlessly integrating it into the company's website to enhance user interaction and streamline communication.",

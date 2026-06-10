@@ -4,92 +4,84 @@ import { AiFillGithub } from "react-icons/ai";
 import { BsLink45Deg } from "react-icons/bs";
 import { motion } from "framer-motion";
 
-const Project = (props) => {
-  return (
-    <motion.div
-      className="px-12 py-8 transition-colors duration-300 transform border rounded-xl hover:border-transparent group dark:border-gray-700 dark:hover:border-transparent feature-card"
-      initial={{ y: -30, opacity: 0 }}
-      whileInView={{ y: 0, opacity: 1 }}
-      viewport={{ once: false, amount: 0.5 }}
-      transition={{ duration: 0.75, delay: 0.1 }}
-    >
-      <div className="flex flex-col sm:-mx-4 sm:flex-row">
-        <img
-          className="flex-shrink-0 object-cover w-24 h-24 rounded-full sm:mx-4 ring-4 ring-gray-300"
-          src={props.image}
-          alt=""
-        />
-
-        <div className="mt-4 sm:mx-4 sm:mt-0">
-          <h1 className="text-xl font-semibold font-poppins capitalize md:text-2xl text-gradient">
-            {props.title}
-          </h1>
-          <p className="font-poppins font-normal text-slate-500 mt-3">
-            Tech Stack
-          </p>
-          <div className="mt-2 text-gray-500 capitalize dark:text-gray-300 group-hover:text-gray-300">
-            <div className="flex sm:flex-row">
-              {props.stack.map((tech, index) => (
-                <div
-                  key={tech.id}
-                  index={index}
-                  className="text-slate-500 mr-5 text-[20px] hover:text-blue-600 tooltip"
-                >
-                  {React.createElement(tech.icon)}
-                  <span className="tooltiptext">{tech.name}</span>
-                </div>
-              ))}
+const Project = (props) => (
+  <motion.div
+    className="bg-[#FDFAF7] border border-[#E2D5C8] rounded-2xl p-6 shadow-sm hover:shadow-[0_8px_28px_rgba(61,43,31,0.15)] hover:border-[#3D2B1F] transition-all duration-200 flex flex-col gap-4"
+    initial={{ y: -20, opacity: 0 }}
+    whileInView={{ y: 0, opacity: 1 }}
+    viewport={{ once: false, amount: 0.3 }}
+    transition={{ duration: 0.6, delay: 0.05 }}
+  >
+    {/* Header: thumbnail + title + tech stack */}
+    <div className="flex items-start gap-4">
+      <img
+        className="w-16 h-16 flex-shrink-0 rounded-xl object-cover ring-2 ring-[#D4B896]"
+        src={props.image}
+        alt={props.title}
+      />
+      <div className="flex-1">
+        <h2 className="font-poppins font-semibold text-[18px] text-gradient leading-snug mb-3">
+          {props.title}
+        </h2>
+        <div className="flex flex-wrap gap-3">
+          {props.stack.map((tech) => (
+            <div
+              key={tech.id}
+              className="text-[18px] text-[#7B5547] hover:text-[#3D2B1F] transition-colors duration-150 tooltip"
+              title={tech.name}
+            >
+              {React.createElement(tech.icon)}
+              <span className="tooltiptext">{tech.name}</span>
             </div>
-          </div>
-        </div>
-      </div>
-
-      <p className="mt-8 text-gray-500 dark:text-gray-300 group-hover:text-gray-300 font-poppins">
-        {props.content}
-      </p>
-
-      <div className="flex mt-4 -mx-2">
-        {props.github ? (
-          <a href={props.github} target="_blank">
-            <AiFillGithub
-              size="2rem"
-              className="text-slate-700 mr-1 hover:text-blue-600"
-            />
-          </a>
-        ) : (
-          ""
-        )}
-        {props.link ? (
-          <a href={props.link} target="_blank">
-            <BsLink45Deg
-              size="2rem"
-              className="text-slate-700 hover:text-blue-600"
-            ></BsLink45Deg>
-          </a>
-        ) : (
-          ""
-        )}
-      </div>
-    </motion.div>
-  );
-};
-
-const Projects = () => {
-  return (
-    <section id="projects" className="mb-16">
-      <h1 className="flex-1 font-poppins font-semibold ss:text-[55px] text-[45px] text-slate-900 leading-tight mb-8">
-        Projects
-      </h1>
-
-      <div className="container px-2 mx-auto mb-8">
-        <div className="grid grid-cols-1 gap-8 mt-8 md:mt-16 md:grid-cols-2">
-          {projects.map((project, index) => (
-            <Project key={project.id} index={index} {...project} />
           ))}
         </div>
       </div>
-    </section>
-  );
-};
+    </div>
+
+    {/* Description */}
+    <p className="font-poppins text-[13px] text-slate-600 leading-relaxed flex-1">
+      {props.content}
+    </p>
+
+    {/* Links */}
+    {(props.github || props.link) && (
+      <div className="flex items-center gap-4 pt-3 border-t border-[#F0EAE2]">
+        {props.github && (
+          <a
+            href={props.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 font-poppins text-[12px] font-semibold text-[#3D2B1F] hover:text-[#7B5547] transition-colors duration-150"
+          >
+            <AiFillGithub size="1rem" /> GitHub
+          </a>
+        )}
+        {props.link && (
+          <a
+            href={props.link}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 font-poppins text-[12px] font-semibold text-[#3D2B1F] hover:text-[#7B5547] transition-colors duration-150"
+          >
+            <BsLink45Deg size="1rem" /> View Project
+          </a>
+        )}
+      </div>
+    )}
+  </motion.div>
+);
+
+const Projects = () => (
+  <section id="projects" className="mb-16">
+    <h1 className="flex-1 font-poppins font-semibold ss:text-[55px] text-[45px] text-slate-900 leading-tight mb-8">
+      Projects
+    </h1>
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+      {projects.map((project, index) => (
+        <Project key={project.id} index={index} {...project} />
+      ))}
+    </div>
+  </section>
+);
 
 export default Projects;

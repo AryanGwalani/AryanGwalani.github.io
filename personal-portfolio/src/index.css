@@ -169,11 +169,11 @@
 .tooltip .tooltiptext {
   visibility: hidden;
   width: 100px;
-  background-color: #1E3A5F;
-  color: #fff;
-  font-size: 14px;
+  background-color: #3D2B1F;
+  color: #FAF7F2;
+  font-size: 12px;
   text-align: center;
-  border-radius: 6px;
+  border-radius: 8px;
   padding: 5px 0;
   position: absolute;
   z-index: 1;
@@ -190,7 +190,7 @@
   margin-left: -5px;
   border-width: 5px;
   border-style: solid;
-  border-color: transparent transparent #1E3A5F transparent;
+  border-color: transparent transparent #3D2B1F transparent;
 }
 
 .tooltip:hover .tooltiptext {
