@@ -60,6 +60,7 @@ import d2c from "./d2c.jpg";
 import jpmorg from "./jpmorg.jpg";
 import ocu1 from "./ocu1.jpg";
 import ocu2 from "./ocu2.jpeg";
+import researchAssistant from "./research_assistant.png";
 
 
 export {
@@ -124,5 +125,6 @@ export {
   manipal,
   icon,
   ethforall,
-  usc
+  usc,
+  researchAssistant
 };

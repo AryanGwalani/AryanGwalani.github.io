@@ -40,6 +40,7 @@ import {
   jpmorg,
   d2c,
   images,
+  researchAssistant,
 } from "../assets";
 
 import {
@@ -114,6 +115,9 @@ import {
   SiKotlin,
   SiLinux,
   SiPlotly,
+  SiFastapi,
+  SiTypescript,
+  SiFramer,
 } from "react-icons/si";
 
 import {
@@ -367,6 +371,48 @@ export const experiences = [
 
 // Add information about all the projects to be listed out in your portfolio
 export const projects = [
+  {
+    id: "project-0",
+    title: "Autonomous Research Assistant",
+    github: "https://github.com/AryanGwalani/autonomous-research-assistant",
+    video: "https://drive.google.com/file/d/1xUiCBBcCdQKMP_nvNgor6ZOaV2eummo1/view?usp=sharing",
+    image: researchAssistant,
+    imagePosition: "top",
+    content:
+      "A multi-agent research assistant built on a real cyclic LangGraph pipeline, not a linear chain. A planner splits questions into sub-questions, parallel researchers pull from live web search and arXiv, a writer synthesizes a report, and a critic agent can reject the draft and route it back for revision or trigger fresh research on missing sub-topics. Wrapped in a full-stack app that streams the pipeline live, and validated with a custom LLM-as-judge harness that measured an 8.7% lift in groundedness and fabrication-avoidance from the critic loop.",
+    stack: [
+      {
+        id: "icon-1",
+        icon: SiPython,
+        name: "Python"
+      },
+      {
+        id: "icon-2",
+        icon: SiFastapi,
+        name: "FastAPI"
+      },
+      {
+        id: "icon-3",
+        icon: SiNextdotjs,
+        name: "Next.js"
+      },
+      {
+        id: "icon-4",
+        icon: SiTypescript,
+        name: "TypeScript"
+      },
+      {
+        id: "icon-5",
+        icon: SiTailwindcss,
+        name: "Tailwind CSS"
+      },
+      {
+        id: "icon-6",
+        icon: SiFramer,
+        name: "Framer Motion"
+      },
+    ],
+  },
   {
     id: "project-1",
     title: "Yogify",

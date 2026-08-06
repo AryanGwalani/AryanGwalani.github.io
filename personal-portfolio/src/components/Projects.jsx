@@ -1,7 +1,7 @@
 import React from "react";
 import { projects } from "../constants";
 import { AiFillGithub } from "react-icons/ai";
-import { BsLink45Deg } from "react-icons/bs";
+import { BsLink45Deg, BsPlayCircle } from "react-icons/bs";
 import { motion } from "framer-motion";
 
 const Project = (props) => (
@@ -16,6 +16,7 @@ const Project = (props) => (
     <div className="flex items-start gap-4">
       <img
         className="w-16 h-16 flex-shrink-0 rounded-xl object-cover ring-2 ring-[#D4B896]"
+        style={{ objectPosition: props.imagePosition || "center" }}
         src={props.image}
         alt={props.title}
       />
@@ -44,7 +45,7 @@ const Project = (props) => (
     </p>
 
     {/* Links */}
-    {(props.github || props.link) && (
+    {(props.github || props.link || props.video) && (
       <div className="flex items-center gap-4 pt-3 border-t border-[#F0EAE2]">
         {props.github && (
           <a
@@ -64,6 +65,16 @@ const Project = (props) => (
             className="inline-flex items-center gap-1.5 font-poppins text-[12px] font-semibold text-[#3D2B1F] hover:text-[#7B5547] transition-colors duration-150"
           >
             <BsLink45Deg size="1rem" /> View Project
+          </a>
+        )}
+        {props.video && (
+          <a
+            href={props.video}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 font-poppins text-[12px] font-semibold text-[#3D2B1F] hover:text-[#7B5547] transition-colors duration-150"
+          >
+            <BsPlayCircle size="1rem" /> Demo Video
           </a>
         )}
       </div>
