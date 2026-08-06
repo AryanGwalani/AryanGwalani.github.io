@@ -64,7 +64,7 @@ const Project = (props) => (
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 font-poppins text-[12px] font-semibold text-[#3D2B1F] hover:text-[#7B5547] transition-colors duration-150"
           >
-            <BsLink45Deg size="1rem" /> View Project
+            <BsLink45Deg size="1rem" /> {props.linkLabel || "View Project"}
           </a>
         )}
         {props.video && (

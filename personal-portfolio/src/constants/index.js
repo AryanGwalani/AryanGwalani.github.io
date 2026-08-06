@@ -458,6 +458,7 @@ export const projects = [
     title: "Unlocking The Streets",
     github: "https://github.com/AryanGwalani/Traffic-Congestion-Prediction-and-Management",
     link: "https://ieeexplore.ieee.org/document/10724090",
+    linkLabel: "View Paper",
     image: traffic,
     content:
       "Developed an intelligent traffic congestion prediction and management system using machine learning, achieving 85.2% accuracy in forecasting urban traffic patterns. Integrated V2I communication protocols and SUMO simulations, optimizing real-time traffic flow with 91.7% accuracy and reducing travel times in urban environments.",
@@ -493,6 +494,7 @@ export const projects = [
     id: "project-3",
     title: "EyeSpy Analytics",
     link: "https://drive.google.com/file/d/1F2FPzlZjEXN_ykNxEno5DR76bRGRKkQb/view?usp=sharing",
+    linkLabel: "View Patent",
     image: cctv,
     content:
       "Innovated an advanced, cloud-based CCTV analytics solution incorporating distributed networks for real-time anomaly detection, classification, and multi-camera tracking, elevating public safety by reducing response times and augmenting emergency response capabilities.",
@@ -523,6 +525,7 @@ export const projects = [
     id: "project-4",
     title: "5G Communication",
     link: "https://ieeexplore.ieee.org/document/10578485",
+    linkLabel: "View Paper",
     image: antenna,
     content:
       "Designed and simulated innovative microstrip antenna arrays for 5G applications, securing superior gain (12.36 dBi) and return loss (-19.2 dB) through strategic optimization of H-slots and array configurations, resulting in increased directivity and elevated communication efficiency.",
