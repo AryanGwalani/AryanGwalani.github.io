@@ -414,42 +414,42 @@ export const projects = [
     ],
   },
   {
-    id: "project-1",
-    title: "Yogify",
-    github: "https://github.com/AryanGwalani/Yogify",
-    image: yogify,
+    id: "project-7",
+    title: "WeatherApp",
+    video: "https://drive.google.com/file/d/1cZU8hBDyoPlc0fXCaFHa9ZP5pobS2bqi/view?usp=sharing",
+    image: weather,
     content:
-      "Developed an AI-powered yoga posture detection app integrating real-time body landmark detection and pose accuracy analysis, featuring auto-tracking to confirm poses, calculate accuracy, set timers, and incorporate speech recognition, enhancing user interaction and experience.",
+      "From real-time summaries to detailed forecasts displayed through dynamic graphs, every feature is crafted for a seamless user experience. Search for cities effortlessly with autocomplete, pin your favorites, and share the day’s weather with a single tap on Twitter. Backed by a powerful Node.js service and built with meticulous attention to detail, it ensures reliability, style, and precision in every interaction.",
     stack: [
       {
         id: "icon-1",
-        icon: IoLogoFirebase,
-        name: "Firebase"
+        icon: IoLogoAndroid,
+        name: "Android APK"
       },
       {
         id: "icon-2",
-        icon: SiPython,
-        name: "Python"
+        icon: SiAndroidstudio,
+        name: "Android Studio"
       },
       {
         id: "icon-3",
-        icon: SiOpencv,
-        name: "OpenCV"
+        icon: SiJson,
+        name: "JSON"
       },
       {
         id: "icon-4",
-        icon: SiGooglecloud,
-        name: "Google Cloud Platform"
+        icon: FaNodeJs,
+        name: "Node.js"
       },
       {
         id: "icon-5",
-        icon: SiFlask,
-        name: "Flask"
+        icon: SiMongodb,
+        name: "MongoDB"
       },
       {
-        id: "icon-5",
-        icon: DiJava,
-        name: "Java"
+        id: "icon-6",
+        icon: SiGooglemaps,
+        name: "Google Maps API"
       },
     ],
   },
@@ -555,6 +555,46 @@ export const projects = [
     ],
   },
   {
+    id: "project-1",
+    title: "Yogify",
+    github: "https://github.com/AryanGwalani/Yogify",
+    image: yogify,
+    content:
+      "Developed an AI-powered yoga posture detection app integrating real-time body landmark detection and pose accuracy analysis, featuring auto-tracking to confirm poses, calculate accuracy, set timers, and incorporate speech recognition, enhancing user interaction and experience.",
+    stack: [
+      {
+        id: "icon-1",
+        icon: IoLogoFirebase,
+        name: "Firebase"
+      },
+      {
+        id: "icon-2",
+        icon: SiPython,
+        name: "Python"
+      },
+      {
+        id: "icon-3",
+        icon: SiOpencv,
+        name: "OpenCV"
+      },
+      {
+        id: "icon-4",
+        icon: SiGooglecloud,
+        name: "Google Cloud Platform"
+      },
+      {
+        id: "icon-5",
+        icon: SiFlask,
+        name: "Flask"
+      },
+      {
+        id: "icon-5",
+        icon: DiJava,
+        name: "Java"
+      },
+    ],
+  },
+  {
     id: "project-5",
     title: "InsightMath",
     github: "https://github.com/AryanGwalani/InsightMath",
@@ -631,46 +671,6 @@ export const projects = [
         id: "icon-5",
         icon: SiMysql,
         name: "MySQL"
-      },
-    ],
-  },
-  {
-    id: "project-7",
-    title: "WeatherApp",
-    link: "https://drive.google.com/file/d/1cZU8hBDyoPlc0fXCaFHa9ZP5pobS2bqi/view?usp=sharing",
-    image: weather,
-    content:
-      "From real-time summaries to detailed forecasts displayed through dynamic graphs, every feature is crafted for a seamless user experience. Search for cities effortlessly with autocomplete, pin your favorites, and share the day’s weather with a single tap on Twitter. Backed by a powerful Node.js service and built with meticulous attention to detail, it ensures reliability, style, and precision in every interaction.",
-    stack: [
-      {
-        id: "icon-1",
-        icon: IoLogoAndroid,
-        name: "Android APK"
-      },
-      {
-        id: "icon-2",
-        icon: SiAndroidstudio,
-        name: "Android Studio"
-      },
-      {
-        id: "icon-3",
-        icon: SiJson,
-        name: "JSON"
-      },
-      {
-        id: "icon-4",
-        icon: FaNodeJs,
-        name: "Node.js"
-      },
-      {
-        id: "icon-5",
-        icon: SiMongodb,
-        name: "MongoDB"
-      },
-      {
-        id: "icon-6",
-        icon: SiGooglemaps,
-        name: "Google Maps API"
       },
     ],
   },
