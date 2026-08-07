@@ -118,6 +118,7 @@ import {
   SiFastapi,
   SiTypescript,
   SiFramer,
+  SiGithubactions,
 } from "react-icons/si";
 
 import {
@@ -379,7 +380,7 @@ export const projects = [
     image: researchAssistant,
     imagePosition: "top",
     content:
-      "A multi-agent research assistant built on a real cyclic LangGraph pipeline, not a linear chain. A planner splits questions into sub-questions, parallel researchers pull from live web search and arXiv, a writer synthesizes a report, and a critic agent can reject the draft and route it back for revision or trigger fresh research on missing sub-topics. Wrapped in a full-stack app that streams the pipeline live, and validated with a custom LLM-as-judge harness that measured an 8.7% lift in groundedness and fabrication-avoidance from the critic loop.",
+      "A multi-agent research assistant built on a real cyclic LangGraph pipeline, not a linear chain. A planner splits questions into sub-questions, parallel researchers pull from live web search and arXiv, a writer synthesizes a report, and a critic agent can reject the draft and route it back for revision or trigger fresh research on missing sub-topics. Wrapped in a full-stack app that streams the pipeline live, and validated with a custom LLM-as-judge harness that measured an 8.7% lift in groundedness and fabrication-avoidance from the critic loop. Containerized with Docker and backed by a GitHub Actions CI pipeline that lints, type-checks, and builds both services on every push.",
     stack: [
       {
         id: "icon-1",
@@ -410,6 +411,16 @@ export const projects = [
         id: "icon-6",
         icon: SiFramer,
         name: "Framer Motion"
+      },
+      {
+        id: "icon-7",
+        icon: SiDocker,
+        name: "Docker"
+      },
+      {
+        id: "icon-8",
+        icon: SiGithubactions,
+        name: "GitHub Actions"
       },
     ],
   },
@@ -461,7 +472,7 @@ export const projects = [
     linkLabel: "View Paper",
     image: traffic,
     content:
-      "Developed an intelligent traffic congestion prediction and management system using machine learning, achieving 85.2% accuracy in forecasting urban traffic patterns. Integrated V2I communication protocols and SUMO simulations, optimizing real-time traffic flow with 91.7% accuracy and reducing travel times in urban environments.",
+      "An AI-powered traffic congestion prediction and management system for urban environments. A GRU (Gated Recurrent Unit) deep learning model forecasts traffic patterns with 85%+ accuracy, paired with Vehicle-to-Infrastructure (V2I) communication over DSRC and SUMO-based traffic simulations to drive adaptive, real-time signal control — improving throughput by over 91% versus fixed-time signals, especially under uneven traffic density.",
     stack: [
       {
         id: "icon-1",
@@ -470,23 +481,23 @@ export const projects = [
       },
       {
         id: "icon-2",
-        icon: SiReact,
-        name: "React"
+        icon: SiTensorflow,
+        name: "TensorFlow"
       },
       {
         id: "icon-3",
-        icon: SiJavascript,
-        name: "JavaScript"
+        icon: SiScikitlearn,
+        name: "Scikit-learn"
       },
       {
         id: "icon-4",
-        icon: SiGooglemaps,
-        name: "Google Maps API"
+        icon: SiPandas,
+        name: "Pandas"
       },
       {
-        id: "icon-4",
-        icon: SiTensorflow,
-        name: "TensorFlow"
+        id: "icon-5",
+        icon: SiNumpy,
+        name: "NumPy"
       },
     ],
   },
@@ -572,8 +583,8 @@ export const projects = [
       },
       {
         id: "icon-2",
-        icon: SiPython,
-        name: "Python"
+        icon: DiJava,
+        name: "Java"
       },
       {
         id: "icon-3",
@@ -582,18 +593,8 @@ export const projects = [
       },
       {
         id: "icon-4",
-        icon: SiGooglecloud,
-        name: "Google Cloud Platform"
-      },
-      {
-        id: "icon-5",
-        icon: SiFlask,
-        name: "Flask"
-      },
-      {
-        id: "icon-5",
-        icon: DiJava,
-        name: "Java"
+        icon: IoLogoAndroid,
+        name: "Android"
       },
     ],
   },
