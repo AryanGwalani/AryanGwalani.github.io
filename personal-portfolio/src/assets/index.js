@@ -61,6 +61,8 @@ import jpmorg from "./jpmorg.jpg";
 import ocu1 from "./ocu1.jpg";
 import ocu2 from "./ocu2.jpeg";
 import researchAssistant from "./research_assistant.png";
+import stride from "./stride.png";
+import supermush from "./supermush.png";
 
 
 export {
@@ -126,5 +128,7 @@ export {
   icon,
   ethforall,
   usc,
-  researchAssistant
+  researchAssistant,
+  stride,
+  supermush
 };

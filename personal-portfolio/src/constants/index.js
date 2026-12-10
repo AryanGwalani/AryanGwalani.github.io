@@ -41,6 +41,8 @@ import {
   d2c,
   images,
   researchAssistant,
+  stride,
+  supermush,
 } from "../assets";
 
 import {
@@ -119,11 +121,13 @@ import {
   SiTypescript,
   SiFramer,
   SiGithubactions,
+  SiLeaflet,
 } from "react-icons/si";
 
 import {
   FaFigma,
-  FaNodeJs
+  FaNodeJs,
+  FaSearchLocation,
 } from "react-icons/fa";
 
 import {
@@ -315,6 +319,23 @@ export const skills = [
 // Add your current/past professional work experience here
 export const experiences = [
   {
+    organisation: "SuperMush",
+    logo: supermush,
+    positions: [
+      {
+        title: "Software Developer",
+        duration: "Sep 2026 – Present",
+        location: "San Diego, CA (Remote)",
+        content: [
+          { text: "Built a Claude-backed support agent that auto-clears 78% of inbox traffic by triaging every Gorgias email with an NLDS intent grammar." },
+          { text: "Mapped every new ticket to 1 of 72 approved reply workflows by fusing intents with live Shopify, Skio, ShipStation and 3PL order state." },
+          { text: "Moved 80% of tickets (53 of 66) to Slack with 0 wrong cancels or refunds by running a state-rechecking Socket Mode service on NixOS/GCP." },
+          { text: "Unified sales, stock and ad ROI from 8 platforms in a Streamlit/DuckDB analytics hub fed by 12 API connectors, with 25/25 figures audited." },
+        ],
+      },
+    ],
+  },
+  {
     organisation: "USC Leonard Davis School of Gerontology",
     logo: usc,
     positions: [
@@ -373,6 +394,42 @@ export const experiences = [
 
 // Add information about all the projects to be listed out in your portfolio
 export const projects = [
+  {
+    id: "project-stride",
+    title: "Stride",
+    github: "https://github.com/prek-khatri/search-hacks",
+    video: "https://youtu.be/OLe6nyvfCJo",
+    image: stride,
+    content:
+      "A transit planner that routes riders past businesses that are actually open, co-built at Telem AI's SearchHack where it placed 2nd of 40 teams. Stride fans out bus, train, light-rail and later-departure queries to the Google Routes API to compare up to 12 routes per trip, twice Google's default 6, then re-ranks them by scoring every walking and waiting minute against the hours of up to 290 nearby businesses, batching 16 cached Telem map searches per API call. To keep LLM hallucinations out of routing, business hours are cross-checked across listings, reviews and the web, and the open/closed decision is made in code. On test trips it cut the minutes spent with nothing open by 5.1 on average in 4 of 8 trips.",
+    stack: [
+      {
+        id: "icon-1",
+        icon: SiPython,
+        name: "Python"
+      },
+      {
+        id: "icon-2",
+        icon: SiFastapi,
+        name: "FastAPI"
+      },
+      {
+        id: "icon-3",
+        icon: SiGooglemaps,
+        name: "Google Routes API"
+      },
+      {
+        id: "icon-4",
+        icon: FaSearchLocation,
+        name: "Telem Search API"
+      },
+      {
+        id: "icon-5",
+        icon: SiLeaflet,
+        name: "Leaflet"
+      },
+    ],
+  },
   {
     id: "project-0",
     title: "Autonomous Research Assistant",
