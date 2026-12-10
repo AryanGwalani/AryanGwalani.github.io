@@ -136,7 +136,8 @@ import { IoHardwareChip, IoLogoAndroid, IoLogoFirebase, IoLogoGitlab } from "rea
 
 import { DiCss3, DiJava, DiMsqlServer, DiRuby } from "react-icons/di";
 
-export const resumeLink = "https://drive.google.com/file/d/1CeCYaouqkywvyqT3NkyIEACSwc_Oue6X/view?usp=sharing";
+// General resume (AI / Forward Deployed Engineer), used by the Resume button in the footer.
+export const resumeLink = "https://drive.google.com/file/d/1tLUYjEZfiwK22Nu5N51G7-5-bNHM_-R5/view?usp=sharing";
 export const repoLink = "https://github.com/AryanGwalani";
 
 export const callToAction = "https://www.linkedin.com/in/aryan-gwalani-b14350218/";
